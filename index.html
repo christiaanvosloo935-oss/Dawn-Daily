@@ -217,90 +217,102 @@ body.in-topic .filter { display: block; max-width: 820px; margin: 14px auto 0; f
    previous EDITION's headlines into PREVIOUS. Everything below the
    END marker is the template and stays unchanged. */
 const EDITION = {
-  number: 17,
-  dateLong: "Saturday, 21 November 2026",
-  compiled: "Compiled 03:55 SAST",
+  number: 18,
+  dateLong: "Sunday, 22 November 2026",
+  compiled: "Compiled 03:57 SAST",
   lead: {
-    section: "Wars & Conflicts",
-    kicker: "Ukraine war · NATO",
-    headline: "Russian cruise missile crashes in Poland during a mass barrage on Ukraine, and Warsaw calls it deliberate",
-    dek: "A Kh-101 came down about 60 km inside Poland on Friday as Russia fired more than 400 drones and over 110 missiles at Ukraine, a day after Trump told Europe that a 'tired' Putin was ready to deal.",
+    section: "South African Politics",
+    kicker: "Coalitions · Gauteng",
+    headline: "ANC and ActionSA strike an in-principle deal to run Gauteng's three metros, shutting out the DA",
+    dek: "ActionSA would keep Tshwane and return Herman Mashaba as Johannesburg mayor while the ANC takes Ekurhuleni, after ActionSA rejected the DA's final offer on Friday night. Nothing has been signed yet.",
     body: [
-      "Prime Minister Donald Tusk said Poland was facing an 'intentional provocation'. The missile fell in the Lublin region roughly 60 km from the Ukrainian border and about 75 km from European military drills preparing for a possible post-war mission in Ukraine; no injuries or damage were immediately reported. Polish jets were scrambled and ground air defences activated. NATO Secretary-General Mark Rutte called it a 'grave violation' of Polish airspace and is expected in Poland this weekend. It is the second Kh-101 to land in the Lublin region since July.",
-      "In Ukraine, President Zelensky said Russia used more than 400 drones and over 110 missiles overnight. At least eight civilians were killed, six of them in Kyiv, and more than a dozen wounded. Strikes on the grid forced Ukraine's three working nuclear plants to cut output and caused emergency outages in 11 regions. Moscow said it hit military-linked sites, including missile and drone assembly plants. The barrage followed Putin's vow to answer Ukraine's strikes on the Kerch bridge.",
-      "Trump told Fox News that Putin had been landing drones and 'a couple of little missiles' in Poland 'by mistake'; it is not clear whether he was referring to Friday's incident. Russia has said any European troops deployed to Ukraine after a peace deal would be legitimate targets, and no date is set for the next round of US-mediated talks."
+      "Under the terms reported by the Sunday Times, the ANC's Loyiso Masuku would be Johannesburg's deputy mayor and the ANC would hold the speakership and the finance, water, transport and human settlements portfolios, while ActionSA would take public safety and economic development. In Tshwane, Nasiphi Moya would stay on as mayor with an ANC deputy, and the EFF would take health, environment and agriculture under a separate agreement. ANC secretary-general Fikile Mbalula insists Ekurhuleni must have an ANC mayor.",
+      "The ANC and ActionSA fall short everywhere on their own, so the pact relies on the EFF and MK. ActionSA chair Michael Beaumont said the four parties would have a one-seat majority in Tshwane and a two-seat majority in Johannesburg, which smaller parties such as the IFP, Rise Mzansi and the PA could widen. He hopes to present a signed deal on Monday, when Johannesburg's council first sits; the mayoral vote may slip to Wednesday.",
+      "The DA won the most votes in all three metros. ActionSA's final terms required Cilliers Brink to step aside in Tshwane and Helen Zille in Johannesburg, which the DA refused. DA leader Geordin Hill-Lewis called ActionSA's proposals regrettable, and Zille said the DA had negotiated in good faith."
     ],
-    why: "A Russian missile on NATO soil tests the alliance just as Washington pushes a peace track, and any escalation feeds the energy and grain prices that shape South African inflation.",
+    why: "Being frozen out of Johannesburg, Tshwane and Ekurhuleni despite topping the polls tests the DA's commitment to the national unity government, and investors are watching for instability in the metros that drive the economy.",
     sources: [
-      { name: "AP (via Spectrum News)", url: "https://spectrumlocalnews.com/us/snplus/international/2026/11/20/russian-missile-crash-poland-" },
-      { name: "Euronews", url: "https://www.euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine" },
-      { name: "Meduza", url: "https://meduza.io/en/news/2026/11/20/trump-says-putin-launched-a-couple-of-small-missiles-into-poland-by-accident-a-couple-of-little-missiles" }
+      { name: "Sunday Times (TimesLIVE)", url: "https://www.timeslive.co.za/politics/2026-11-21-actionsa-anc-deal-sews-up-gauteng-metros/" },
+      { name: "BusinessTech", url: "https://businesstech.co.za/news/government/885006/actionsa-anc-eff-and-mk-looking-ready-to-sweep-gauteng-and-leave-the-da-with-nothing/" },
+      { name: "EWN", url: "https://www.ewn.co.za/2026/11/20/da-s-offer-is-not-a-proposal-but-an-insult-actionsa-after-coalition-talks-fail" }
     ]
   },
   numbers: [
-    { k: "S&P 500", v: "6,910", n: "Down 3.7% on Friday and 8.6% on the week; now in correction (AP)" },
-    { k: "Rand/dollar", v: "R17.56", n: "Friday morning, near its weakest in a year (Reuters)" },
-    { k: "Brent crude", v: "$92.57", n: "Up 0.6% on Friday on Hormuz tensions (AP)" },
-    { k: "Russian barrage", v: "510+", n: "Over 400 drones and 110+ missiles fired at Ukraine overnight, per Zelensky" },
-    { k: "95 petrol (Dec)", v: "-R2.90/l", n: "Projected inland cut from 2 December (mid-month CEF data)" }
+    { k: "Johannesburg council", v: "138/270", n: "Seats held by ANC, ActionSA, EFF and MK; 136 needed for a majority" },
+    { k: "Rand/dollar", v: "R17.53", n: "Friday; close to 7% weaker than on 9 November (BusinessTech)" },
+    { k: "Brent crude", v: "$92.57", n: "Friday close, up 0.6% on Hormuz tensions (AP)" },
+    { k: "Nasdaq, week", v: "-10%", n: "Worst week since the March 2020 lockdowns (NPR)" },
+    { k: "Ebola, DRC", v: "5,678", n: "Deaths among 11,613 confirmed Bundibugyo cases to 17 November (WHO)" }
   ],
   sections: [
     {
       id: "conflicts", name: "Wars & Conflicts",
       stories: [
         {
-          kicker: "Iran war · Hormuz",
-          headline: "Tanker set ablaze off Oman as Trump signals he may hold off on new Iran strikes until 2027",
-          dek: "UKMTO said an outbound tanker was hit by an unknown projectile 8 nautical miles north of Khasab on Friday; Iran's Revolutionary Guards said it struck a mine.",
+          kicker: "Iran war · Gulf",
+          headline: "Iran fires missiles and drones at US bases in Bahrain as tanker attacks around Hormuz continue",
+          dek: "Bahrain said its air defences intercepted several attacks late on Saturday and that one hit a civilian industrial site, causing a fire but no injuries. UKMTO reported two tankers struck by projectiles off Oman's Khasab.",
           body: [
-            "No casualties or pollution were reported. Trump told Israel's Channel 12 he was 'not rushing' a decision on Iran and could wait until the new year, though sources say the US and Israel are weighing a new assault as Iran moves military and nuclear sites underground. Israeli opposition figure Avigdor Liberman said there was no security case for striking now. Iran's foreign ministry rejected Trump's claim, made without evidence, that it may be pursuing chemical or biological weapons.",
-            "In Washington, the Senate on Thursday rejected a House-passed war powers resolution by 48 to 51, the first vote on the war since the midterms; Republicans Susan Collins, Lisa Murkowski and Rand Paul voted for it and Democrat John Fetterman against. Months of indirect US-Iran talks have not produced a ceasefire to reopen the strait."
+            "The Revolutionary Guards said they targeted US positions at Riffa and Awali and destroyed two Patriot radars; neither Bahrain nor the US military confirmed this. Iran's navy said a tanker caught fire after hitting a mine in a restricted area east of the strait, and it is unclear whether that was one of the ships UKMTO reported. The IRGC also claimed to have shot down an MQ-9 Reaper and an MQ-1 drone; the US had not commented. Euronews reports more than 14 Iranian tankers gathering off Kharg Island to run the US blockade, with Tehran threatening a 'fierce' response if they are stopped.",
+            "ABC News, drawing on UKMTO and IMO data, says attacks in and around the strait in October and November are running at their highest rate since the war began. A Qatari delegation held talks in Tehran on Friday; Foreign Minister Abbas Araghchi said reopening Hormuz would be 'not difficult' if Washington ends the blockade and lifts sanctions, while Trump told Fox News he wants a 'permanent' deal that rules out an Iranian bomb."
           ],
-          why: "Each strike near Hormuz keeps tanker insurance high, even as Brent's retreat points to a big South African petrol price cut in December.",
+          why: "Hormuz disruption is feeding South Africa's medicine shortages through delayed raw materials and keeps fuel costs high even as a December petrol cut looms.",
           sources: [
-            { name: "Reuters (via Yahoo News)", url: "https://www.yahoo.com/news/world/articles/tanker-catches-fire-projectile-strike-170458570.html" },
-            { name: "CBS News", url: "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/" },
-            { name: "Times of Israel", url: "https://www.timesofisrael.com/liveblog-november-20-2026/" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade" },
+            { name: "ABC News", url: "https://abcnews.com/International/strait-hormuz-attacks-increased-highest-level-iran-war/story?id=138304456" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping" }
+          ]
+        },
+        {
+          kicker: "Ukraine war · NATO",
+          headline: "Rutte vows in Warsaw to defend Poland as NATO prepares to discuss the Russian missiles; strike on Zelensky's hometown kills two",
+          dek: "Warsaw now says two Russian missiles and a suspected drone came down in the southeast on Friday, and NATO's main decision-making body will take up the incident on Monday.",
+          body: [
+            "Visiting Warsaw on Saturday, NATO Secretary-General Mark Rutte pledged to protect Polish territory and said the alliance would establish what happened to find any weaknesses. Poland's defence minister said the missiles fell at Nowy Lipowiec and Rudnik nad Sanem and the drone at Molodycz, with one missile landing about 35 km from where European troops were exercising. Poland has not invoked Article 4 but wants more support under NATO's Eastern Sentry mission and better detection over its territory. Moscow has not commented.",
+            "Late on Friday a Russian ballistic missile hit central Kryvyi Rih, killing a seven-year-old boy and a 20-year-old woman and wounding 60 people, including six children; a hospital, schools and about 25 apartment blocks were damaged, AP reports."
+          ],
+          why: "Repeated Russian incursions into NATO airspace raise the risk of a wider European war, with knock-on effects for trade and fuel prices in South Africa.",
+          sources: [
+            { name: "AFP (via CP24)", url: "https://www.cp24.com/news/world/2026/11/21/nato-chief-pledges-to-defend-poland-after-russian-missile-incursion/" },
+            { name: "AP (via ABC News)", url: "https://abcnews.com/International/wireStory/ballistic-missile-attack-zelenskyys-hometown-central-ukraine-kills-138340723" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond" }
+          ]
+        },
+        {
+          kicker: "Baltic Sea",
+          headline: "Drones set a sanctioned Russian cargo ship ablaze in the Gulf of Finland, and Finland points to Ukraine",
+          dek: "The Kaliningrad-bound Sparta II was hit by two drones on Saturday and drifted into Finnish waters; its crew stayed aboard.",
+          body: [
+            "Finnish forces detected the attack west of Suursaari island, imposed temporary air and sea restrictions and informed NATO. The defence forces said Ukraine was likely responsible; Kyiv had not commented. The Border Guard found no environmental damage, and Finland's defence ministry suspects a Russian helicopter briefly violated its airspace during the response. Prime Minister Petteri Orpo said Ukraine has the right to fight back but that the war is spilling into Finland's vicinity. The ship was sanctioned by the US in 2022."
+          ],
+          why: "It carries the war at sea into waters bordered by NATO members, raising the risk of incidents involving alliance forces.",
+          sources: [
+            { name: "BBC (via Yahoo News)", url: "https://www.yahoo.com/news/world/articles/russia-bound-ship-attacked-gulf-182214729.html" }
           ]
         },
         {
           kicker: "Gaza · Ceasefire",
-          headline: "Board of Peace warns the Gaza truce could collapse and threatens to hand the 'keys' to the UN",
-          dek: "Its first annual report to the UN Security Council says the gap between what was agreed and what is happening on the ground is now the main risk to the process.",
+          headline: "Israeli strikes kill nine in Gaza over two days as the IDF says an 'aid' vehicle carried Islamic Jihad men",
+          dek: "Three people were killed on Saturday in a vehicle that witnesses said was distributing food aid; Israel's military said they were PIJ militants.",
           body: [
-            "The board said continued Israeli strikes and Hamas military activity have stalled the road map, and that Israel has not let the interim technocratic administration start work, delaying the international stabilisation force meant to oversee Israeli withdrawal, Hamas disarmament and reconstruction. It warned civilians face another winter in tents and rubble.",
-            "On Friday a board official said it would hand Gaza's keys to the UN if Israeli 'intransigence' continued, the Times of Israel reported."
+            "The National reports six people killed on Friday in Bureij, Deir al-Balah and Nuseirat, after a day-long Israeli tank operation in central Gaza, and three on Saturday. The IDF said the vehicle moved food and logistics for armed groups and called the aid-worker claims false. Board of Peace adviser Josh Gruenbaum told Ynet the board would 'hand the keys' of Gaza to the UN if Israel kept obstructing reconstruction, as rain and cold worsen conditions for the displaced."
           ],
-          why: "A breakdown would revive the war at the centre of South Africa's ICJ genocide case against Israel.",
+          why: "Continuing deaths under the truce bear on South Africa's genocide case against Israel at the ICJ and on the credibility of the US-led peace plan.",
           sources: [
-            { name: "AP (via KSL)", url: "https://www.ksl.com/article/51646481/board-of-peace-warning-of-gaza-ceasefire-collapse-without-immediate-action" },
-            { name: "Times of Israel", url: "https://www.timesofisrael.com/liveblog-november-20-2026/" }
-          ]
-        },
-        {
-          kicker: "Horn of Africa",
-          headline: "Ethiopia and Eritrea mass troops along their border, raising fears of a new war",
-          dek: "Conflict monitors say the two armies are within striking distance and traded drone and artillery fire near Badme last week, Reuters reports.",
-          body: [
-            "ACLED says Ethiopian drones hit likely Eritrean positions near Badme on 12 November and Eritrean artillery replied, followed by a clash on the Ethiopian side the next day. Reuters could not confirm the skirmishes, and a source close to a pro-Ethiopian Tigrayan force disputes them. Ethiopia says Eritrean troops entered Tigray in October to back rebels, which Asmara denies.",
-            "The International Crisis Group warns the fighting could draw the two states into direct conflict. Their 1998-2000 border war killed tens of thousands."
-          ],
-          why: "A new Horn of Africa war would add to instability along the Red Sea route and test the African Union's crisis diplomacy.",
-          sources: [
-            { name: "Reuters (via TimesLIVE)", url: "https://www.timeslive.co.za/news/africa/2026-11-18-ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say/" }
+            { name: "Jerusalem Post", url: "https://www.jpost.com/israel-news/defense-news/article-915643" },
+            { name: "The National", url: "https://www.thenationalnews.com/news/mena/2026/11/21/strikes-kill-nine-in-gaza-as-board-of-peace-adviser-criticises-israel/" }
           ]
         },
         {
           kicker: "Yemen · Saudi Arabia",
-          headline: "Saudi-led coalition tells civilians to leave Hodeidah port as the Houthis threaten Jeddah",
-          dek: "Friday's warning suggested airstrikes on Yemen's main Red Sea port could be imminent.",
+          headline: "Saudi-led coalition intercepts three Houthi ballistic missiles fired at Riyadh after striking Hodeidah",
+          dek: "The interceptions early on Saturday followed coalition strikes on the Red Sea port and on Sanaa that the coalition said hit weapons-smuggling facilities.",
           body: [
-            "Houthi authorities said Saudi forces killed 19 people in an attack on a civilian boat, a figure not independently verified, and threatened Saudi Red Sea ports including Jeddah. Saudi forces said they intercepted a ballistic missile and two drones aimed at the south of the kingdom. Yemen's civil war reignited in July."
+            "Riyadh issued eight emergency alerts in 24 hours, two days after a Houthi strike damaged the Public Investment Fund tower. The coalition also said it destroyed a drone aimed at the kingdom's south. The Houthis have threatened Jeddah, Riyadh's financial district and the Al-Shuqaiq power station, and told airlines Saudi airspace is unsafe. No casualties were reported; the UN warned the fighting could disrupt aid routes in Yemen."
           ],
-          why: "Fighting around Hodeidah keeps Red Sea shipping diverted round the Cape, raising freight costs.",
+          why: "A widening Saudi-Houthi war keeps Red Sea shipping diverted round the Cape of Good Hope.",
           sources: [
-            { name: "CBS News", url: "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/" },
-            { name: "Times of Israel", url: "https://www.timesofisrael.com/liveblog-november-20-2026/" }
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh" }
           ]
         }
       ]
@@ -309,45 +321,55 @@ const EDITION = {
       id: "politics", name: "World Politics",
       stories: [
         {
-          kicker: "Europe · Brexit",
-          headline: "Britain and the EU seal a post-Brexit reset on food trade, youth mobility and carbon levies",
-          dek: "Prime Minister Andy Burnham agreed the package with Ursula von der Leyen and António Costa at a Brussels summit on Friday, a decade after the referendum.",
+          kicker: "United States · Congress",
+          headline: "Trump orders federal contractors to clear congressional requests with the White House",
+          dek: "An executive order signed on Friday threatens termination or debarment for firms that fail to notify the administration or ignore its instructions on withholding privileged material.",
           body: [
-            "The deal eases checks on animal and plant products, which London values at £5.1bn a year; lets up to 100,000 young people from each side live and work in the other for up to three years, double what the UK first wanted; and links emissions trading so each side's goods, such as steel, are exempt from the other's carbon border levy. On student fees the UK has offered 'significantly reduced' rather than home rates.",
-            "Each side must still complete its own legal process, and talks continue in some areas. Burnham called it a good day for Britain; Nigel Farage called him naive."
+            "The order covers all federal contractors and subcontractors, about 100,000 companies by Bloomberg Government's estimate, and tells the Office of Management and Budget to write compliance guidance. A White House fact sheet says confidentiality with contractors is needed to avoid 'deadlock' in critical programmes.",
+            "It comes as Democrats prepare to take control of the House after the midterms. Incoming Oversight chair Robert Garcia said Congress has wide latitude to investigate and Democrats would not be deterred."
           ],
-          why: "Closer UK-EU alignment on food rules matters to South African fruit and wine exporters that sell into both markets.",
+          why: "The balance between the White House and a Democratic Congress will shape US policy, including trade decisions such as AGOA that affect South Africa.",
           sources: [
-            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/20/eu-and-uk-seal-reset-deal" },
-            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/20/eu-and-britain-to-agree-steps-towards-relations-reset" }
+            { name: "ABC News", url: "https://www.goodmorningamerica.com/news/story/trump-orders-federal-contractors-coordinate-white-house-congressional-138344717" }
           ]
         },
         {
-          kicker: "Ukraine · Diplomacy",
-          headline: "European leaders push back on Trump's claim that a 'tired' Putin is ready to deal",
-          dek: "Germany's Friedrich Merz dismissed the Shenzhen summit as a photo opportunity, and Poland's Donald Tusk said Trump's faith in Putin's goodwill seemed unshakable despite the facts.",
+          kicker: "Lebanon",
+          headline: "Lebanon's president tells Hezbollah to hand over its weapons and Israel to leave 'every inch' of the south",
+          dek: "On the eve of independence day, Joseph Aoun named Israeli occupation and Iranian-backed arms outside state control as twin obstacles to sovereignty.",
           body: [
-            "Trump made the claim when he joined Thursday's Berlin meeting of Ukraine's allies by phone, the Washington Post reported, also complaining that Europe was spending 'billions and billions' on the war; US officials denied he urged Europe to stop funding Kyiv. Merz said a Yalta-style carve-up would not bring peace.",
-            "Putin has ruled out a limited energy and Black Sea truce after the Kerch bridge strikes, repeated his demand that Ukraine withdraw from the rest of Donetsk and rejected European troops in any post-war arrangement."
+            "Aoun proposed tackling both at once and said Hezbollah's weapons had once served a purpose but now harm the country. He also demanded an end to Israeli strikes and the return of Lebanese detainees. Israeli strikes hit the Nabatieh, Bint Jbeil and Marjayoun districts on Saturday. A US-mediated framework signed in June on Hezbollah's disarmament and a phased Israeli withdrawal has stalled, and Al Jazeera reports more than 4,300 people killed by Israeli attacks since the latest war began in March."
           ],
-          why: "A transatlantic split over Ukraine reshapes the order South Africa is trying to navigate through its non-aligned stance and BRICS.",
+          why: "Disarming Hezbollah and an Israeli withdrawal would close one front of the regional war that is keeping oil prices high.",
           sources: [
-            { name: "Hromadske", url: "https://hromadske.ua/en/amp/war/274685-trump-says-putin-is-ready-for-ukraine-peace-deal-as-russian-leader-vows-retaliation-repeats-demands" },
-            { name: "AP (via Spectrum News)", url: "https://spectrumlocalnews.com/us/snplus/international/2026/11/20/russian-missile-crash-poland-" }
+            { name: "Asharq Al-Awsat", url: "https://english.aawsat.com/arab-world/5212132-lebanon-awaits-hezbollah%E2%80%99s-response-aoun%E2%80%99s-independence-initiative" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference" }
           ]
         },
         {
-          kicker: "Israel · Coalition",
-          headline: "Eisenkot sets out three routes to power, including a minority government backed by Arab parties",
-          dek: "Facing a 6 December deadline, he says talks with the ultra-Orthodox parties are serious and the Likud track gets one more chance, while Netanyahu again demands a unity government.",
+          kicker: "Brazil",
+          headline: "Jailed former president Bolsonaro in intensive care with an intestinal obstruction",
+          dek: "The 71-year-old was admitted to Brasília's DF Star hospital on Friday and is stable and conscious, doctors say.",
           body: [
-            "The options are a government backed by the Haredi parties, a unity government with Likud, or a 'national emergency government' relying on Arab-led parties' votes without Arab ministers. Talks with Likud reportedly stalled over Netanyahu's demand to be sole prime minister and to include Otzma Yehudit.",
-            "Avigdor Liberman calls the Haredi route the only practical option and says he will vote against a minority government; Naftali Bennett also opposes relying on Arab parties. Eisenkot can ask for a 14-day extension."
+            "He has a gastric tube for nutrition and there is no discharge date; his son Carlos said he may need another operation, which would be about his tenth since he was stabbed in 2018. Bolsonaro is serving a 27-year sentence for trying to stay in power after losing the 2022 election and has been under house arrest on health grounds since March. The Supreme Court is due next month to rule on a law that could shorten the sentences of those convicted in the coup plot."
           ],
-          why: "Who governs Israel will decide policy on Gaza and Iran and the tone of its strained ties with South Africa.",
+          why: "His health and the sentencing law remain flashpoints in Brazil, South Africa's BRICS partner.",
           sources: [
-            { name: "Jewish Telegraphic Agency", url: "https://www.jta.org/2026/11/20/israel/citing-urgency-eisenkot-outlines-3-paths-to-government-signaling-openness-to-arab-party-backing" },
-            { name: "Times of Israel", url: "https://www.timesofisrael.com/liveblog-november-20-2026/" }
+            { name: "AFP (via CP24)", url: "https://www.cp24.com/news/world/2026/11/21/brazil-ex-president-bolsonaro-in-intensive-care-over-intestinal-issue/" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/brazils-jair-bolsonaro-in-intensive-care-with-bowel-obstruction" }
+          ]
+        },
+        {
+          kicker: "Europe · Cost of living",
+          headline: "Cost-of-living protests spread across Europe as France marks a sixth weekend of marches",
+          dek: "France's interior ministry counted 82,500 marchers on Saturday, down from 106,000 a week earlier, while unions rallied in Lisbon and Italy's CGIL staged a nationwide strike on Friday.",
+          body: [
+            "In France, students, unions and the Yellow Vests want lower living costs and better-funded schools, and oppose a bill giving more legal protection to police who fire their weapons; organisers claimed 150,000. Portugal's CGTP marched for higher pay and affordable housing, and Germany's Gen Z regelt campaign announced protests in 73 places."
+          ],
+          why: "Street pressure over living costs is squeezing European governments' room for defence and Ukraine spending.",
+          sources: [
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/thousands-protest-across-europe-over-living-costs-and-housing" },
+            { name: "Keystone-SDA (via blue News)", url: "https://www.bluewin.ch/en/news/tens-of-thousands-of-people-are-protesting-again-in-france-li.3673914" }
           ]
         }
       ]
@@ -356,54 +378,55 @@ const EDITION = {
       id: "sa-politics", name: "South African Politics",
       stories: [
         {
-          kicker: "Coalitions · Gauteng",
-          headline: "DA-ActionSA talks collapse as Mashaba calls the DA's offer 'an insult' and leans toward the ANC",
-          dek: "ActionSA rejected the DA's counter-proposal after Thursday night's meeting and gave it until 8pm on Friday to improve its offer for Gauteng's three metros.",
+          kicker: "Obituary",
+          headline: "Former deputy president and UN Women chief Phumzile Mlambo-Ngcuka dies at 71",
+          dek: "She died on Friday from complications after a recent medical procedure, the government said. A Category 2 state funeral is set for 28 November, and flags fly at half-mast from today.",
           body: [
-            "Herman Mashaba said the ANC's proposal was more satisfactory. In a letter dated 18 November, ANC secretary-general Fikile Mbalula accepted ActionSA's bid for the Johannesburg and Tshwane mayoralties, but the Sunday Times reports the ANC wants the speaker's chair and the finance portfolio wherever it governs with ActionSA, plus Johannesburg's deputy mayoralty and key service portfolios and the Ekurhuleni mayoralty. Sticking points remain, including ActionSA's call for municipal illegal-immigration units, which the ANC rejects.",
-            "The ANC (64), ActionSA (42), EFF (17) and MK (15) together hold 138 of Johannesburg's 270 seats, two more than a majority. Business Day says the coalition uncertainty and its risk to the national unity government helped push the rand to its weakest close in a year. The outcome of ActionSA's deadline was not known at the time of compiling."
+            "Mlambo-Ngcuka was minerals and energy minister from 1999 to 2005 and Thabo Mbeki's deputy president from 2005 to 2008, then led UN Women as a UN under-secretary-general from 2013 to 2021, and became chancellor of the University of Johannesburg in 2022. President Ramaphosa, who is in the US, called her a true patriot committed to uplifting women; the ANC, its youth league and ActionSA also paid tribute. A memorial service is on Tuesday in Rivonia and the funeral on Saturday at Middledrift in the Eastern Cape."
           ],
-          why: "Being shut out of all three Gauteng metros despite topping the polls would strain the DA's place in the GNU and is already weighing on markets.",
+          why: "She was one of the most senior South African women in global diplomacy, with a legacy spanning energy policy and gender equality.",
           sources: [
-            { name: "EWN", url: "https://www.ewn.co.za/2026/11/20/da-s-offer-is-not-a-proposal-but-an-insult-actionsa-after-coalition-talks-fail" },
-            { name: "Sunday Times (TimesLIVE)", url: "https://www.sundaytimes.timeslive.co.za/politics/2026-11-20-anc-wants-purse-strings-speakers-as-price-for-backing-actionsa-mayors/" },
-            { name: "Business Day", url: "https://www.businessday.co.za/markets/2026-11-20-coalition-jitters-add-to-rand-and-jse-pain-as-global-pressure-mounts/" }
+            { name: "The Witness", url: "https://witness.co.za/news/2026/11/21/tributes-pour-in-for-former-deputy-president-phumzile-mlambo-ngcuka/" },
+            { name: "SA Government statement (EIN Presswire)", url: "https://einpresswire.com/article/958256575/president-cyril-ramaphosa-confirms-state-funeral-category-2-for-former-deputy-president-phumzile-mlambo-ngcuka" }
           ]
         },
         {
-          kicker: "Parliament · US relations",
-          headline: "MPs across parties reject US pressure to drop South Africa's transformation policies",
-          dek: "A National Assembly mini-plenary on Friday debated how to defend sovereignty after Washington gave notice of South Africa's removal from AGOA.",
+          kicker: "KwaZulu-Natal · eThekwini",
+          headline: "ANC and MK agree in principle on an eThekwini pact that would give MK the Durban mayoralty",
+          dek: "With 86 and 37 seats, the two would hold 123 of the 223-seat council ahead of Tuesday's first sitting, and ActionSA is set to take the deputy mayoralty.",
           body: [
-            "ANC MP Andisiwe Kumbaca said transformation is not an act of hostility toward anyone, and the DA's Ryan Smith said his party rejects any form of diplomatic coercion against South Africa's right to set its own laws. MPs urged government not to change redress policies to satisfy a foreign government, and some parties accused the US of using tariffs to punish developing countries."
+            "The Mail & Guardian reports the ANC would back MK in eThekwini in return for MK support in Msunduzi, with the ANC taking the iLembe district mayoralty and MK KwaDukuza; an ANC leader stressed nothing had been signed. The DA (57) and IFP (15) cannot reach the 112-seat threshold. IOL reports ANC provincial task-team convenor Mike Mabuyakhulu is accused of lobbying Durban business leaders for an ANC-DA-IFP alternative; the ANC confirmed the meeting but called the claims a mischievous campaign."
           ],
-          why: "Losing AGOA's duty-free access hits exporters such as carmakers and citrus growers, so the stand-off carries real economic costs.",
+          why: "An MK-led Durban would give Jacob Zuma's party control of the country's third-largest city and its port economy.",
           sources: [
-            { name: "EWN", url: "https://www.ewn.co.za/2026/11/20/mps-reject-diplomatic-coercion-by-the-us-over-sas-transformation-policies" }
+            { name: "Mail & Guardian", url: "https://mg.co.za/politics/2026-11-19-anc-mkp-eff-actionsa-to-block-da-in-ethekwini/" },
+            { name: "IOL", url: "https://iol.co.za/news/politics/2026-11-20-anc-kzn-defends-mabuyakhulu-amid-claims-of-business-lobbying-over-coalition-talks/" }
           ]
         },
         {
-          kicker: "KwaZulu-Natal",
-          headline: "ANC and MK prepare weekend talks on sharing power in eThekwini and other hung KZN councils",
-          dek: "MK won about 38% in eThekwini, the DA about 25% and the ANC about 16%, so no government can be formed there without MK.",
+          kicker: "GNU",
+          headline: "Hill-Lewis says leaving the unity government 'isn't ever off the table' as the DA faces a Gauteng shutout",
+          dek: "The DA leader's remark came as markets weighed what the metro realignment means for the national coalition formed in 2024.",
           body: [
-            "EWN reports that 34 KwaZulu-Natal municipalities produced no outright winner and that mayors are due to be elected by councils next week. The talks are awkward for the ANC, since MK's rise is one of the main reasons for its decline in the province."
+            "Hill-Lewis has called a metro deal that excludes the DA a 'big mistake' that voters will punish, and says the party will go into opposition in the metros if it goes ahead. He had proposed a reciprocal arrangement in which the DA would back ActionSA in Tshwane in return for support for DA mayors in Johannesburg and Ekurhuleni. Investec's Annabel Bishop says markets care more about coalition stability than about which parties govern, and does not expect an ANC-ActionSA administration to hurt the metros."
           ],
-          why: "An ANC-MK deal in Durban would extend the realignment under way in Gauteng to the country's third-largest city.",
+          why: "A DA exit would end the national coalition that has steadied markets since 2024 and reopen the question of who governs with the ANC.",
           sources: [
-            { name: "EWN", url: "https://ewn.co.za/coalition-talks-mbalula-instructs-anc-kzn-leadership-to-meet-with-mk-party" }
+            { name: "BusinessTech", url: "https://businesstech.co.za/news/finance/885339/rand-gets-hammered-as-the-dollar-rises/" },
+            { name: "BusinessTech", url: "https://businesstech.co.za/news/government/884904/da-leader-geordin-hill-lewis-responds-to-actionsa-and-anc-deal-to-take-joburg-tshwane-and-ekurhuleni/" },
+            { name: "Sunday Times (TimesLIVE)", url: "https://www.timeslive.co.za/politics/2026-11-21-actionsa-anc-deal-sews-up-gauteng-metros/" }
           ]
         },
         {
-          kicker: "Eastern Cape",
-          headline: "Nelson Mandela Bay and Buffalo City postpone first council sittings as coalition talks drag on",
-          dek: "Several hung Eastern Cape councils delayed their inaugural meetings after Cogta urged them not to rush.",
+          kicker: "Parliament · Intelligence",
+          headline: "DA uses a snap debate to press for the overdue split of the State Security Agency",
+          dek: "MPs said the General Intelligence Laws Amendment Act, signed about 20 months ago, has still not been brought into effect.",
           body: [
-            "Nelson Mandela Bay put off its sitting to allow more talks with the DA, which is expected to form a coalition with smaller parties. Buffalo City, where Princess Faku was expected to be renominated as mayor, also postponed, as did Ndlambe, Mnquma and Mbhashe. No new dates were given."
+            "The law lets the SSA be divided into separate domestic and foreign services, in line with recommendations from a high-level review panel and the Zondo commission on misuse of the agency. The DA's Emma Powell described a cycle of findings and promises without accountability, and Janho Engelbrecht called for every rand spent on intelligence to be audited. The Patriotic Alliance called for a parliamentary inquiry into Operation Mayibuye, the alleged R12m spying operation on the EFF. Minister Khumbudzo Ntshavheni said in May that implementation was a priority this year."
           ],
-          why: "Every week without a functioning council delays budgets and service decisions in metros with fragile finances.",
+          why: "Delays leave in place an agency structure that the Zondo commission found had been abused for factional ends.",
           sources: [
-            { name: "EWN", url: "https://www.ewn.co.za/2026/11/20/ec-municipalities-postpone-plans-to-hold-inaugural-council-meetings" }
+            { name: "EWN", url: "https://www.ewn.co.za/2026/11/21/da-slams-delays-in-bringing-intelligence-law-into-effect" }
           ]
         }
       ]
@@ -413,29 +436,16 @@ const EDITION = {
       stories: [
         {
           kicker: "COP31 · Antalya",
-          headline: "COP31 runs into overtime, deadlocked over a draft that no longer mentions fossil fuels",
-          dek: "Nearly 200 countries missed Friday's deadline; a third draft is expected on Saturday after Saudi Arabia and other producers forced the words out.",
+          headline: "COP31 presidency tables a compromise text after all-night talks, with adoption set for Sunday morning",
+          dek: "Murat Kurum told a late-night plenary the new package addresses concerns over fossil fuels and adaptation finance. Countries had until 03:00 GMT to object before a 06:00 GMT session to approve it.",
           body: [
-            "Australia's opening draft called for a faster transition away from fossil fuels, but Thursday's text dropped every reference along with a $120bn-a-year adaptation target, saying only that adaptation finance should triple. The EU warned the meeting risked becoming a 'fossil summit', and Panama has threatened to formally object unless the final text adds climate finance, an oil production cap and an admission that goals are being missed.",
-            "The draft's centrepiece would lift electricity to 35% of final energy use by 2035 without requiring renewables, so fossil-fired power could count. An adviser to African negotiators said disappointment was widespread. The US is absent for a second year, and next year's summit is in Addis Ababa."
+            "Reuters did not report how the new text treats fossil fuels. Thursday's nine-page draft never explicitly mentioned coal, oil or gas, and on Saturday the EU's Wopke Hoekstra said no deal was better than a bad one; about 130 countries backed the EU's demand to recognise the transition away from fossil fuels agreed in Dubai. Saudi Arabia and other Arab producers argued that each country should set its own energy mix, and Panama wanted oil output capped.",
+            "Australia, which chairs the talks, and host Turkey consulted nearly 200 delegations, and least developed countries want easier access to climate finance. Any deal needs consensus, so a single objection could still delay adoption. The outcome was not known at the time of compiling."
           ],
-          why: "Weak fossil-fuel language gives coal-heavy South Africa breathing room but undercuts its push for adaptation and transition finance.",
+          why: "The fossil-fuel and adaptation-finance wording will shape pressure on coal-dependent South Africa and the money available for its just energy transition.",
           sources: [
-            { name: "AP (via Pittsburgh Post-Gazette)", url: "https://www.post-gazette.com/nation-world/un-climate-fossil-fuels-turkey-MSBSM6HTBDW2TFMBR5T43CCN6E/" },
-            { name: "AFP/Reuters (via Yahoo News)", url: "https://www.yahoo.com/news/science/articles/fossil-fuel-talks-deadlock-pushes-230641602.html" },
-            { name: "CNN (via Yahoo News)", url: "https://www.yahoo.com/news/science/articles/two-words-could-derail-world-080015603.html" }
-          ]
-        },
-        {
-          kicker: "COP31 · Host",
-          headline: "Host Turkey leaves COP31 with more than $26bn in deals, led by a $15bn Chinese renewables pact",
-          dek: "The agreements, including $5.1bn from development banks, contrast with the stalled global negotiations.",
-          body: [
-            "Al-Monitor reports the preliminary China deal covers renewable energy, alongside accords with Saudi Arabia and Canada whose values were not disclosed. Turkish officials did not comment."
-          ],
-          why: "Hosts increasingly use COPs to land bilateral investment, a model South Africa has pursued through its Just Energy Transition partnership.",
-          sources: [
-            { name: "Al-Monitor", url: "https://www.al-monitor.com/originals/2026/11/cop31-delivers-deals-host-turkey-climate-diplomacy-stalls" }
+            { name: "Reuters (via GMA News)", url: "https://www.gmanetwork.com/news/topstories/world/1010357/cop31-climate-talks-close-to-final-deal-says-summit-president/story/" },
+            { name: "RTÉ", url: "https://www.rte.ie/news/environment/2026/1121/1600094-cop31-turkey/" }
           ]
         }
       ]
@@ -445,29 +455,27 @@ const EDITION = {
       stories: [
         {
           kicker: "Mathematics · AI",
-          headline: "Anthropic mathematician claims he and Claude proved the Riemann hypothesis; checks have only begun",
-          dek: "Levent Alpöge released the claimed proof on Friday as a vast Lean archive rather than a conventional paper, and it has not been independently verified.",
+          headline: "Claimed Riemann proof may run to 17 million lines of Lean code, and no one has yet read it all",
+          dek: "Imperial College's Kevin Buzzard gave the estimate for Levent Alpöge's machine-checked argument, released on Friday; independent experts are still working to verify it.",
           body: [
-            "The 1859 conjecture on the distribution of prime numbers is mathematics' most famous open problem; Alpöge says the work also covers the generalised hypothesis. The archive runs to about 175,000 files. Early checks found its main theorem statements compile against Lean's standard maths library, but compiling alone does not show the code proves the intended statement, and mathematicians must still examine its definitions and assumptions.",
-            "Oxford's James Maynard, a Fields medallist, said it would be a historic milestone if it fully checks out and that he suspects it will prove correct, but checking will take time. Clay Institute prize rules require peer-reviewed publication and two years of scrutiny. (Disclosure: this paper is compiled by Claude, made by Anthropic.)"
+            "Alpöge, a member of Anthropic's technical staff, posted a four-page overview saying he and Claude had proved the generalised Riemann hypothesis. Buzzard says nobody yet understands why the result is true but expects that to change within weeks. Queen Mary University of London's Abhishek Saha said a correct proof would shatter his model of reality and that credit belongs to Alpöge rather than the AI. The hypothesis is one of the Clay Institute's seven $1m Millennium Prize Problems, and the claim remains unverified. (Disclosure: this paper is compiled by Claude, made by Anthropic.)"
           ],
-          why: "If confirmed, it would mark AI moving from assisting with mathematics to helping settle its hardest questions.",
+          why: "Whether a proof too long for any human to read can be accepted will set the terms for AI's role in mathematics.",
           sources: [
-            { name: "Interesting Engineering", url: "https://interestingengineering.com/ai-robotics/anthropic-167-year-old-riemann-hypothesis-claude" },
-            { name: "IBM Think", url: "https://www.ibm.com/think/news/anthropic-claude-riemann-hypothesis-math-proof" }
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked" }
           ]
         },
         {
-          kicker: "Geology · Nature",
-          headline: "3.95-billion-year-old rocks in China hint that crust was dragged into the mantle in Earth's infancy",
-          dek: "Zircons from Hebei's Shimen Complex, the second-oldest confirmed rocks on Earth, suggest surface rock that had touched water was pulled about 50 km down.",
+          kicker: "Particle physics · CERN",
+          headline: "LHCb finds first single-experiment evidence of a beauty-quark decay predicted once in 10 billion",
+          dek: "The upgraded detector saw signs of the B0 meson decaying into two muons at 3.2 sigma, short of the 5 sigma needed to claim a discovery.",
           body: [
-            "The team, led by Hangqiang Xie of the Chinese Academy of Geological Sciences, analysed hafnium and oxygen isotopes in three samples. They caution this does not prove modern plate tectonics was under way and suggest mantle upwelling or an impact could explain it. Only Canada's Acasta Gneiss, at about 4.03 billion years, is older."
+            "The analysis of 18 inverse femtobarns of 13.6 TeV collisions recorded in 2024 and 2025 also gives the world's most precise measurements of the related Bs decay to two muons and its effective lifetime. All results agree with the Standard Model. The paper is an arXiv preprint and has not yet been peer reviewed; the University of Manchester publicised it this week."
           ],
-          why: "It adds evidence to the debate over when the processes that built continents began.",
+          why: "Rare decays are among the most sensitive tests for physics beyond the Standard Model, and so far the model is holding.",
           sources: [
-            { name: "IFLScience", url: "https://www.iflscience.com/some-of-earths-oldest-rock-has-been-found-in-china-dating-back-395-billion-years-85213" },
-            { name: "Interesting Engineering", url: "https://interestingengineering.com/science/3-95-gya-rocks-china-reveal-earths-tectonics" }
+            { name: "LHCb Collaboration (arXiv)", url: "https://arxiv.org/abs/2611.00230" },
+            { name: "University of Manchester (ScienceDaily)", url: "https://www.sciencedaily.com/releases/2026/11/261119194530.htm" }
           ]
         }
       ]
@@ -476,52 +484,54 @@ const EDITION = {
       id: "health", name: "Health & Medicine",
       stories: [
         {
-          kicker: "Medicines · Western Cape",
-          headline: "Cape Town clinics stretched as about 50 critical public-sector medicines run short",
-          dek: "Patients needing epilepsy, psychiatric, TB and contraceptive drugs are returning repeatedly without supplies, and the province says its two-to-three-month buffer is gone.",
+          kicker: "Outbreaks · WHO",
+          headline: "Bundibugyo Ebola stays a global emergency as DRC cases pass 11,600 with almost 5,700 deaths",
+          dek: "WHO's 20 November update reports 945 new confirmed cases and 480 deaths since its previous bulletin, with active transmission in 48 health zones and still no approved vaccine or specific treatment.",
           body: [
-            "Daily Maverick reports the Vrygrond Community Care Clinic is 25% busier than normal and Retreat CHC handles about 750 visits a day; some chronic patients have gone up to three months without medicine. Cancer drugs, anaesthetics, and rabies and oral polio vaccines are among items being sourced through section 21 authorisations.",
-            "The Western Cape health department blames manufacturing and regulatory problems, supplier constraints, port and customs backlogs and testing delays, and says patients are not turned away. MEC Mireille Wenger first raised stock-outs in June and has written to Health Minister Aaron Motsoaledi and Transport Minister Barbara Creecy."
+            "The crude case fatality rate in the DRC is 48.9%, with Ituri and North Kivu worst affected. Kenya (9 cases, 2 deaths, none since 19 October) and Nigeria (one imported case, evacuated and recovered) are in 42-day countdowns. WHO rates the national risk very high and the risk high for well-connected countries with weak response capacity; on 18 November it confirmed the outbreak remains a public health emergency of international concern.",
+            "Africa CDC's Jean Kaseya warned last week that more than 80% of new cases arise outside known contact lists and that only $1.3bn of $2.9bn pledged has been released. Trials of two new candidate vaccines were approved in early November, with results expected in early 2027."
           ],
-          why: "Plan for substitutions and missed doses, especially in epilepsy and psychiatry, where interruptions risk breakthrough seizures and relapse.",
+          why: "The licensed Ebola vaccine targets the Zaire species, not Bundibugyo, so travel histories and early isolation of suspected viral haemorrhagic fever remain the main defence in South African emergency units.",
           sources: [
-            { name: "Daily Maverick", url: "https://www.dailymaverick.co.za/article/2026-11-19-desperate-wait-for-cape-towns-neglected-patients-as-sa-drug-shortage-worsens/" }
+            { name: "WHO Disease Outbreak News", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" }
+          ]
+        },
+        {
+          kicker: "Medicines · Supply",
+          headline: "Transnet offloads the first six of 18 priority medicine shipments as Motsoaledi promises relief",
+          dek: "Eighteen containers of essential medicines were cleared on Friday night, and the health minister says deliveries to clinics and hospitals should follow within days.",
+          body: [
+            "The health department had asked Transnet and the transport department to prioritise the 18 shipments. Motsoaledi blames several problems at once: the Hormuz closure disrupting imported active pharmaceutical ingredients, about 95% of medicines arriving by sea, stricter SAHPRA enforcement of good manufacturing practice that has shut some production lines, and congestion at Durban port partly blamed on a new IT system. He warned that clearing the port will not end shortages immediately."
+          ],
+          why: "Expect stock-outs to persist for some lines; confirm supply or a substitute before discharging patients on chronic therapy.",
+          sources: [
+            { name: "Channel Africa (SABC)", url: "https://www.channelafrica.co.za/channelafrica/news/sa-minister-promises-relief-for-medicine-shortages-as-transnet-clears-cargo/" },
+            { name: "Sunday Times (TimesLIVE)", url: "https://www.sundaytimes.timeslive.co.za/news/2026-11-19-motsoaledi-cites-global-local-woes-for-medicine-supply-crisis/" }
+          ]
+        },
+        {
+          kicker: "Radiology · JAMA",
+          headline: "Childhood imaging radiation linked to a dose-dependent rise in brain tumours in a 3.7-million-child cohort",
+          dek: "A brain dose equal to one head CT was associated with about one extra brain tumour per 1,266 scans by age 21, with a stronger link for aggressive tumours.",
+          body: [
+            "The retrospective study followed children born 1996-2016 in six US health systems and Ontario for a mean of 12.3 years; 1,536 brain tumours were diagnosed. One head CT delivered a mean brain dose of 66.2 mGy. Against no exposure, hazard ratios rose from 1.86 at 5-50 mGy to 3.85 at 150 mGy or more, and the excess relative risk was 1.27 per 100 mGy (1.51 for aggressive histologies). The authors attribute about 10% of the cohort's brain tumours to imaging and urge careful justification and dose minimisation. As an observational study it cannot prove causation."
+          ],
+          why: "It reinforces using decision rules such as PECARN for paediatric head injury and choosing ultrasound or MRI when they can answer the question.",
+          sources: [
+            { name: "JAMA", url: "https://jamanetwork.com/journals/jama/fullarticle/2857040" }
           ]
         },
         {
           kicker: "Neurology · JAMA",
-          headline: "Nicotinamide riboside fails in early Parkinson's and did worse than placebo, NOPARK trial finds",
-          dek: "In the Norwegian phase 3 trial, the NAD+ precursor was associated with greater MDS-UPDRS worsening after a year.",
+          headline: "Blood tau marker tracks high-stage CTE in a small autopsy series of former American football players",
+          dek: "Plasma eMTBR-tau was higher in 18 players with autopsy-confirmed chronic traumatic encephalopathy than in 3 without, while p-tau217 did not separate them.",
           body: [
-            "410 patients at 11 centres were randomised to 500 mg twice daily or placebo for 52 weeks. MDS-UPDRS I-III scores worsened by 2.45 points on treatment and improved by 0.27 on placebo (adjusted difference 2.72; 95% CI 0.47 to 4.98; p=0.02). The authors conclude the findings do not support it as a disease-modifying therapy."
+            "In 21 brain donors who gave blood in life, levels distinguished high-stage CTE from low-stage or no CTE, but low-stage disease did not differ from none. Levels were highest with coexisting Alzheimer pathology, though the high-stage association held after excluding those cases. No diagnostic accuracy figures were reported, and the authors call for larger validation studies."
           ],
-          why: "Patients taking NAD+ supplements for neuroprotection can be told the best trial evidence points the other way.",
+          why: "A blood test could one day help assess contact-sport athletes in life, but this is very early evidence and not ready for clinical use.",
           sources: [
-            { name: "JAMA", url: "https://jamanetwork.com/journals/jama/fullarticle/2855023" }
-          ]
-        },
-        {
-          kicker: "Cardiology · JAMA",
-          headline: "Primary-prevention ICDs show no significant benefit in mid-range LVEF with scar, CMR GUIDE finds",
-          dek: "Among 353 patients with LVEF 36-50% and myocardial scar on cardiac MRI, an ICD did not significantly reduce sudden death or major ventricular arrhythmia compared with a loop recorder.",
-          body: [
-            "The open-label trial ran at 18 sites in Australia, Germany and the UK with a median follow-up of 6.3 years. The composite outcome occurred in 7.8% of the ICD group and 9.2% of the loop-recorder group (HR 0.76; 95% CI 0.37 to 1.58)."
-          ],
-          why: "It argues against extending ICDs to mid-range ejection fractions on scar alone, which matters where devices are scarce and costly.",
-          sources: [
-            { name: "JAMA", url: "https://jamanetwork.com/journals/jama/fullarticle/2853395" }
-          ]
-        },
-        {
-          kicker: "Paediatrics · Approval",
-          headline: "FDA approves weekly somapacitan for growth failure in Turner syndrome",
-          dek: "Novo Nordisk's Sogroya is the first long-acting growth hormone cleared for girls with Turner syndrome aged 2.5 and older.",
-          body: [
-            "In the REAL8 Turner cohort, 105 girls aged 2.5-10 were randomised 2:1 to weekly somapacitan 0.24 mg/kg or daily somatropin 0.05 mg/kg for 52 weeks. Annualised height velocity was 8.9 cm/year versus 9.7 cm/year, a difference of -0.8 cm/year. Adult height data are lacking, and the daily comparator dose was below the US maximum labelled dose."
-          ],
-          why: "Weekly dosing could ease the burden of daily injections, though local registration and cost remain hurdles.",
-          sources: [
-            { name: "Contemporary Pediatrics", url: "https://www.contemporarypediatrics.com/view/fda-approves-once-weekly-somapacitan-for-children-with-turner-syndrome" }
+            { name: "JAMA", url: "https://jamanetwork.com/journals/jama/fullarticle/2857054" }
           ]
         }
       ]
@@ -530,54 +540,30 @@ const EDITION = {
       id: "economy", name: "Economy & Markets",
       stories: [
         {
-          kicker: "Wall Street",
-          headline: "S&P 500 and Dow fall into correction as chip stocks crash and the Nasdaq erases its 2026 gains",
-          dek: "On Friday the S&P 500 fell 3.7% to 6,910.39, the Nasdaq 5.3% to 22,617.73 and the Dow 1.9% to 48,147.33; the S&P lost 8.6% on the week.",
+          kicker: "Rand · Markets",
+          headline: "Rand ends the week near R17.53 after losing close to 7% since 9 November, and economists split on how much politics is to blame",
+          dek: "A stronger dollar, bets on a US rate hike in December and the AI sell-off are hitting emerging markets as Gauteng's coalition talks reach their end game.",
           body: [
-            "The Philadelphia semiconductor index dropped 10.7%, with Nvidia down 13.8%, Micron 13.9%, AMD 13.3% and Broadcom 12.1%, AP reports. Investors are questioning AI valuations and spending, midterm results favoured candidates who want slower data-centre building, and Nvidia is still reeling from Jensen Huang's exit. The S&P 500 is more than 10% below its 6 October record after seven straight losses.",
-            "Japan's Nikkei and South Korea's Kospi had each fallen more than 5%. The 10-year Treasury yield eased to 4.93%, and most stocks outside tech rose."
+            "PSG's Johann Els says the slide has relatively little to do with local developments and reflects the dollar index climbing from about 101.8 to nearly 104 and weaker global risk appetite; he sees no need to panic. Investec's Annabel Bishop says markets care more about whether coalitions are stable than who forms them.",
+            "TimesLIVE reports the JSE all share closed on Thursday at its lowest since September 2025, gold is about 30% and platinum about 42% below pre-war levels, and the 10-year bond yield touched 8.975% before easing."
           ],
-          why: "Global risk aversion hits emerging-market assets such as the rand and JSE, and dents savings with offshore exposure.",
+          why: "A weaker rand erodes December's expected petrol cut and raises the cost of imported medicines and equipment.",
           sources: [
-            { name: "AP (via Springfield News-Sun)", url: "https://www.springfieldnewssun.com/nation-world/s-p-500-sinks-3-7-and-nasdaq-composite-goes-negative-for-the-year-as/article_c781a44f-74d5-5580-8393-7d4ff3a6a170.html" },
-            { name: "CBS News", url: "https://www.cbsnews.com/news/stocks-enter-correction-territory-ai-fears/" }
+            { name: "BusinessTech", url: "https://businesstech.co.za/news/finance/885339/rand-gets-hammered-as-the-dollar-rises/" },
+            { name: "TimesLIVE", url: "https://www.timeslive.co.za/politics/2026-11-20-rand-and-jse-pay-the-price-of-not-knowing-who-will-run-joburg/" }
           ]
         },
         {
-          kicker: "Rand · JSE",
-          headline: "Rand slides to about R17.56, its weakest in a year, as coalition jitters meet a strong dollar",
-          dek: "The currency extended Thursday's 1% fall to its worst close since November 2025 and is down about 4.4% this month.",
+          kicker: "Wall Street · AI",
+          headline: "Nasdaq's 10% weekly fall is its worst since the March 2020 lockdowns as doubts over AI spending deepen",
+          dek: "The S&P 500 and Dow ended Friday in correction, and Anthropic's shares slipped back near their IPO price after a 17% first-day jump.",
           body: [
-            "Reuters cites uncertainty over coalition talks that may sideline the DA in Johannesburg, a dollar near a 19-month high and the Reserve Bank's 4-3 rate split. Business Day says the JSE all share closed 0.33% lower at 106,216 on Thursday, its lowest since September 2025 and 17.3% below its February record, while gold is about 30% below late-February levels. The 2035 bond yield held at about 8.64%."
+            "NPR reports investors are questioning whether returns will justify the billions borrowed for data centres, and worry about interlinked financing: Nvidia holds Anthropic shares, lends to companies that buy its chips and is a major investor in CoreWeave, so trouble at one or two firms could spread. Other pressures include the Federal Reserve's September rate rise, its first in over three years, and Democratic control of Congress, which points to tougher AI rules and slower data-centre building.",
+            "AI investment helped lift US growth to a 3.4% annualised rate last quarter, and AI stocks are widely held through index funds and pensions. (Disclosure: this paper is compiled by Claude, made by Anthropic.)"
           ],
-          why: "A weaker rand trims December's expected petrol cut and raises the cost of imported medicines and equipment.",
+          why: "A prolonged AI-led downturn would weigh on global growth and on emerging-market assets such as the rand and JSE.",
           sources: [
-            { name: "Reuters (via CNBC Africa)", url: "https://www.cnbcafrica.com/2026/south-african-rand-near-one-year-low-with-coalition-talks-in-focus" },
-            { name: "Business Day", url: "https://www.businessday.co.za/markets/2026-11-20-coalition-jitters-add-to-rand-and-jse-pain-as-global-pressure-mounts/" }
-          ]
-        },
-        {
-          kicker: "Fuel prices",
-          headline: "Mid-month data point to a cut of about R2.90 a litre in 95 petrol in December",
-          dek: "Central Energy Fund projections show inland 95 falling from R30.24 to about R27.34, 93 down about R2.65, 500ppm diesel up 28c and 50ppm diesel down 12c.",
-          body: [
-            "The cut reflects Brent's fall from about $118 at the end of October to about $92, partly offset by the weaker rand. The figures cover 30 October to 16 November and exclude slate levy changes; final adjustments take effect on 2 December. A reversal of fuel tax relief in January will add 50c a litre to petrol and R1.50 to diesel."
-          ],
-          why: "Cheaper petrol should ease inflation from October's 5.2%, though this week's rand slide could shave the cut.",
-          sources: [
-            { name: "Business Day", url: "https://www.businessday.co.za/news/2026-11-17-heres-what-you-could-pay-for-petrol-and-diesel-in-december/" }
-          ]
-        },
-        {
-          kicker: "Consumer law",
-          headline: "Tribunal rules that automatic 10% restaurant service charges break consumer law",
-          dek: "The National Consumer Tribunal found that the operator of TriBeCa Standard breached the Consumer Protection Act by adding the charge to bills.",
-          body: [
-            "The National Consumer Commission's investigation found about 200 such charges were processed daily. Tips must be voluntary, and the commission plans nationwide inspections in the coming months."
-          ],
-          why: "Diners can decline automatic service charges; tipping stays at their discretion.",
-          sources: [
-            { name: "EWN", url: "https://www.ewn.co.za/2026/11/20/tribunal-rules-restaurant-s-automatic-10-service-charge-violates-consumer-protection-act" }
+            { name: "NPR (via MPR News)", url: "https://www.mprnews.org/story/2026/11/21/npr-ai-stock-markets-anthropic-nvidia" }
           ]
         }
       ]
@@ -586,52 +572,27 @@ const EDITION = {
       id: "tech", name: "Technology & AI",
       stories: [
         {
-          kicker: "Anthropic · Shares",
-          headline: "Anthropic shares lose 8.5% on their second day but stay above the $83 IPO price",
-          dek: "ANT closed at $88.91 on Friday, about 23% below Thursday's brief peak of $115.10, as the AI sell-off deepened.",
+          kicker: "Cybersecurity · FBI",
+          headline: "FBI's national crime database is reportedly breached, and Trump appears to confirm the hack",
+          dek: "CNN and NBC reported on Friday that the National Crime Information Center, used by police across the US for warrants and background checks, had been compromised.",
           body: [
-            "CBS notes the slide from the peak is steeper than Facebook's early fall after its 2012 listing. (Disclosure: this paper is compiled by Claude, made by Anthropic.)"
+            "It would be the FBI's second hacking incident this year. Speaking to Fox News on Saturday, Trump said 'it's not good' while suggesting it could be given a positive spin. The FBI and its director, Kash Patel, had not commented."
           ],
-          why: "The record listing has become a real-time gauge of investor faith in AI, which is now moving global markets.",
+          why: "Breaches of core law-enforcement systems show the scale of state-level cyber risk, a warning for South African government systems after past attacks on Transnet and the justice department.",
           sources: [
-            { name: "AP (via Springfield News-Sun)", url: "https://www.springfieldnewssun.com/nation-world/s-p-500-sinks-3-7-and-nasdaq-composite-goes-negative-for-the-year-as/article_c781a44f-74d5-5580-8393-7d4ff3a6a170.html" },
-            { name: "CBS News", url: "https://www.cbsnews.com/news/stocks-enter-correction-territory-ai-fears/" }
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports" }
           ]
         },
         {
-          kicker: "Cybersecurity · EU",
-          headline: "European Commission confirms an AI-generated cyber campaign disrupted its systems",
-          dek: "Spokesman Thomas Regnier said attackers misused a publicly available AI tool; several applications were taken offline and most are back.",
+          kicker: "Cybersecurity · USDA",
+          headline: "US agriculture department takes systems offline after a security breach, disrupting farmer payment tools",
+          dek: "An internal email says USDA's security centre uncovered an incident that forced a reset of all database passwords.",
           body: [
-            "The intrusion was detected on 22 October and disclosed after Politico reported it. Politico says CERT-EU saw attackers using ARTEX, an AI penetration-testing framework, which the Commission has not confirmed. Regnier said there is so far no evidence of a breach of staff data as a whole and no known ransom demand, and he declined to attribute the attack."
+            "Nextgov reports that payment tools used between USDA and farmers and client-facing loan and aid applications were inaccessible over several days, with intermittent outages expected through the week. It is not known who was responsible or whether data was taken, and USDA has not commented on the record."
           ],
-          why: "It is one of the first confirmed cases of AI tooling turned on a major government, a warning for under-resourced public systems including South Africa's.",
+          why: "Attacks on agricultural payment systems show how cyber incidents can ripple into food supply chains.",
           sources: [
-            { name: "Help Net Security", url: "https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/" }
-          ]
-        },
-        {
-          kicker: "AI agents · Privacy",
-          headline: "Meta's Muse agent showed staff other people's private data, a Reuters investigation finds",
-          dek: "Employees reported seeing strangers' childcare requests, product orders and bank balances in the AI agent's replies.",
-          body: [
-            "One employee asking about the weather and tides was shown bank balances; another got a reminder about a Signal message from her sister without having granted access to other apps. Meta said staff test versions with features that are not yet public and that testing helps it add safeguards. Muse launched in September and has more than 10 million downloads."
-          ],
-          why: "As agents gain access to accounts and messages, data leakage becomes a POPIA question for South African users.",
-          sources: [
-            { name: "TechCrunch (citing Reuters)", url: "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/" }
-          ]
-        },
-        {
-          kicker: "Apple · AI",
-          headline: "Apple is building an agent that can operate a computer, Bloomberg reports",
-          dek: "A job listing describes an assistant that browses, works across apps, runs commands and writes code; Apple has considered launching as early as late 2027.",
-          body: [
-            "Development is at an early stage. Bloomberg also reports macOS 27.3 will warn users against giving third-party agents full computer access. Apple did not respond to requests for comment."
-          ],
-          why: "Apple's entry would bring computer-use agents to a mass consumer base already courted by Anthropic, OpenAI and Meta.",
-          sources: [
-            { name: "TechCrunch (citing Bloomberg)", url: "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/" }
+            { name: "Nextgov/FCW", url: "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/" }
           ]
         }
       ]
@@ -641,39 +602,36 @@ const EDITION = {
 
 /* Headlines from the previous edition (only one day is kept). */
 const PREVIOUS = {
-  dateLong: "Friday, 20 November 2026 (Edition 16)",
+  dateLong: "Saturday, 21 November 2026 (Edition 17)",
   items: [
-    { section: "World Politics", headline: "Trump, Xi and Putin sign a vague 'declaration toward peace' that skips Ukraine and Iran" },
-    { section: "Wars & Conflicts", headline: "Iran turns anti-ship cruise missiles on Gulf tankers as Trump says he is in no rush to strike" },
-    { section: "Wars & Conflicts", headline: "Russia launches a mass missile attack on Ukraine after a third strike on the Kerch bridge" },
-    { section: "Wars & Conflicts", headline: "Israel says its tank raid into central Gaza is over and the main road has reopened" },
-    { section: "Wars & Conflicts", headline: "Houthi strike damages a tower in Riyadh's financial district" },
-    { section: "World Politics", headline: "World Court finds Myanmar committed genocide against the Rohingya, a first against any state" },
-    { section: "World Politics", headline: "Eisenkot's bloc pledges unity after Bennett's three-hour Netanyahu meeting" },
-    { section: "World Politics", headline: "Zelensky meets Trump's envoys and 40-plus allies in Berlin as Trump dials in from China" },
-    { section: "South African Politics", headline: "ANC, ActionSA, EFF and MK move to formalise a metro pact, with MK predicting a deal by Friday afternoon" },
-    { section: "South African Politics", headline: "FF Plus fails to broker a DA-ActionSA deal as Tshwane delays its first council sitting" },
-    { section: "South African Politics", headline: "Cape Town re-elects Hill-Lewis as mayor as other metros race the 27 November deadline" },
-    { section: "South African Politics", headline: "Madlanga inquiry hears of JMPD interference, an R1.5m theft and a bribery confession made 'out of fear'" },
-    { section: "South African Politics", headline: "Mashatile promises consequences for officials who fail to deliver water" },
-    { section: "Climate & Environment", headline: "COP31's revised draft drops every mention of fossil fuels on the summit's last scheduled day" },
-    { section: "Climate & Environment", headline: "Antarctic ice cliffs collapse faster than modelled but then stabilise, a study of 15,000 cliffs finds" },
-    { section: "Science", headline: "Astronomers catch a star spiralling inside a giant companion for the first time" },
-    { section: "Science", headline: "A 309-million-year-old fossil from Illinois is named a new species" },
-    { section: "Science", headline: "The source of Stonehenge's six-tonne Altar Stone remains unknown after candidate sites are ruled out" },
-    { section: "Health & Medicine", headline: "Motsoaledi tells doctors to prescribe alternatives as public-sector medicine availability falls to 83.4%" },
-    { section: "Health & Medicine", headline: "FDA approves cemdisiran, a three-monthly siRNA against C5, for AChR-positive myasthenia gravis" },
-    { section: "Health & Medicine", headline: "First drug approved for the neurological symptoms of type 3 Gaucher disease" },
-    { section: "Health & Medicine", headline: "Each generation is reaching old age with better memory, a 219,000-person study finds" },
-    { section: "Health & Medicine", headline: "Inherited CDK12 mutations linked to aggressive prostate cancer" },
-    { section: "Economy & Markets", headline: "Reserve Bank holds the repo rate at 7.25% in a 4-3 split, with three members wanting a hike" },
-    { section: "Economy & Markets", headline: "Dow sheds 1,101 points as Anthropic's debut fails to lift AI stocks" },
-    { section: "Economy & Markets", headline: "Rand hovers near its weakest level this year at about R17.31 after the rate hold" },
-    { section: "Economy & Markets", headline: "Brent steadies near $92 as Hormuz attacks offset fears of a supply glut" },
-    { section: "Technology & AI", headline: "Anthropic closes its first day of trading up 17% at $97.17 after the largest IPO on record" },
-    { section: "Technology & AI", headline: "Arizona opens a criminal investigation into OpenAI and others over 'rogue AI agents' in banks" },
-    { section: "Technology & AI", headline: "Ramaphosa offers ageing power-station sites to Silicon Valley for AI data centres" },
-    { section: "Technology & AI", headline: "Google launches Gemini 4 Neon, aimed at coding and long multi-step tasks" }
+    { section: "Wars & Conflicts", headline: "Russian cruise missile crashes in Poland during a mass barrage on Ukraine, and Warsaw calls it deliberate" },
+    { section: "Wars & Conflicts", headline: "Tanker set ablaze off Oman as Trump signals he may hold off on new Iran strikes until 2027" },
+    { section: "Wars & Conflicts", headline: "Board of Peace warns the Gaza truce could collapse and threatens to hand the 'keys' to the UN" },
+    { section: "Wars & Conflicts", headline: "Ethiopia and Eritrea mass troops along their border, raising fears of a new war" },
+    { section: "Wars & Conflicts", headline: "Saudi-led coalition tells civilians to leave Hodeidah port as the Houthis threaten Jeddah" },
+    { section: "World Politics", headline: "Britain and the EU seal a post-Brexit reset on food trade, youth mobility and carbon levies" },
+    { section: "World Politics", headline: "European leaders push back on Trump's claim that a 'tired' Putin is ready to deal" },
+    { section: "World Politics", headline: "Eisenkot sets out three routes to power, including a minority government backed by Arab parties" },
+    { section: "South African Politics", headline: "DA-ActionSA talks collapse as Mashaba calls the DA's offer 'an insult' and leans toward the ANC" },
+    { section: "South African Politics", headline: "MPs across parties reject US pressure to drop South Africa's transformation policies" },
+    { section: "South African Politics", headline: "ANC and MK prepare weekend talks on sharing power in eThekwini and other hung KZN councils" },
+    { section: "South African Politics", headline: "Nelson Mandela Bay and Buffalo City postpone first council sittings as coalition talks drag on" },
+    { section: "Climate & Environment", headline: "COP31 runs into overtime, deadlocked over a draft that no longer mentions fossil fuels" },
+    { section: "Climate & Environment", headline: "Host Turkey leaves COP31 with more than $26bn in deals, led by a $15bn Chinese renewables pact" },
+    { section: "Science", headline: "Anthropic mathematician claims he and Claude proved the Riemann hypothesis; checks have only begun" },
+    { section: "Science", headline: "3.95-billion-year-old rocks in China hint that crust was dragged into the mantle in Earth's infancy" },
+    { section: "Health & Medicine", headline: "Cape Town clinics stretched as about 50 critical public-sector medicines run short" },
+    { section: "Health & Medicine", headline: "Nicotinamide riboside fails in early Parkinson's and did worse than placebo, NOPARK trial finds" },
+    { section: "Health & Medicine", headline: "Primary-prevention ICDs show no significant benefit in mid-range LVEF with scar, CMR GUIDE finds" },
+    { section: "Health & Medicine", headline: "FDA approves weekly somapacitan for growth failure in Turner syndrome" },
+    { section: "Economy & Markets", headline: "S&P 500 and Dow fall into correction as chip stocks crash and the Nasdaq erases its 2026 gains" },
+    { section: "Economy & Markets", headline: "Rand slides to about R17.56, its weakest in a year, as coalition jitters meet a strong dollar" },
+    { section: "Economy & Markets", headline: "Mid-month data point to a cut of about R2.90 a litre in 95 petrol in December" },
+    { section: "Economy & Markets", headline: "Tribunal rules that automatic 10% restaurant service charges break consumer law" },
+    { section: "Technology & AI", headline: "Anthropic shares lose 8.5% on their second day but stay above the $83 IPO price" },
+    { section: "Technology & AI", headline: "European Commission confirms an AI-generated cyber campaign disrupted its systems" },
+    { section: "Technology & AI", headline: "Meta's Muse agent showed staff other people's private data, a Reuters investigation finds" },
+    { section: "Technology & AI", headline: "Apple is building an agent that can operate a computer, Bloomberg reports" }
   ]
 };
 /* ====================== EDITION DATA: END ====================== */
