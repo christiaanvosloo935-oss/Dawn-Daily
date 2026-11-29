@@ -217,91 +217,79 @@ body.in-topic .filter { display: block; max-width: 820px; margin: 14px auto 0; f
    previous EDITION's headlines into PREVIOUS. Everything below the
    END marker is the template and stays unchanged. */
 const EDITION = {
-  number: 24,
-  dateLong: "Saturday, 28 November 2026",
-  compiled: "Compiled 03:54 SAST",
+  number: 25,
+  dateLong: "Sunday, 29 November 2026",
+  compiled: "Compiled 03:52 SAST",
   lead: {
-    section: "South African Politics",
-    kicker: "Metros · Coalitions",
-    headline: "Mashaba wins Johannesburg and the ANC takes Ekurhuleni as the DA is shut out of every Gauteng metro",
-    dek: "ActionSA's Herman Mashaba beat the DA's Helen Zille by 170 votes to 97 to become Johannesburg mayor, hours after the ANC's Mziyanda Mketsu was elected in Ekurhuleni. Both rely on a pact of the ANC, ActionSA, the EFF and MK.",
+    section: "World Politics",
+    kicker: "Israel · Coalition",
+    headline: "Netanyahu offers to let Eisenkot serve first as prime minister in a rotation deal; the two sides meet today",
+    dek: "The caretaker prime minister proposed a unity government with Gadi Eisenkot leading first and himself as alternate. Eisenkot answered with an invitation to immediate talks and a 24-hour test of Likud's seriousness.",
     body: [
-      "The four-party bloc holds 138 of Johannesburg's 270 seats, according to BusinessTech, although MK's full participation is still uncertain; the ANC's Adolph Marema was elected speaker. The DA, which won the most votes in the city, becomes the official opposition with 91 seats after ActionSA rejected its offer of a confidence-and-supply arrangement. Mashaba was mayor from 2016 to 2019 under the DA before leaving to found ActionSA, and had once vowed never to govern with the ANC. Reuters notes that Johannesburg has had seven mayors since 2021 and runs a budget of nearly R100 billion.",
-      "In Ekurhuleni, Mketsu won 141 votes against the DA's Khathutshelo Rasilingwane, the EFF's Nthabiseng Tshivhenga became speaker and the ANC's Philiswa Madlebe beat former mayor Tania Campbell for chief whip. The bloc has 128 of 224 seats there, enough for a majority even without MK. With ActionSA's Nasiphi Moya re-elected in Tshwane on Thursday, the same alliance now runs all three Gauteng metros.",
-      "ANC secretary-general Fikile Mbalula called the DA a 'party of last resort' for local coalitions, even though the two parties have governed together nationally since 2024."
+      "Netanyahu said he would set aside his view that the largest party should lead because of what he called the scale of the threats facing Israel. According to the Jerusalem Post, he does not want the rotation to start at once but only after an unspecified sensitive security issue is resolved, a condition that could lead Eisenkot's camp to reject it. The Telegraph reports Netanyahu wants a senior post and a guaranteed return to the top job, and framed the move as a way of keeping Arab parties out of power.",
+      "Eisenkot, who has the president's mandate and has pledged to present a government by 6 December without seeking an extension, said he had sent Likud a detailed compromise proposal a week ago and heard nothing. His bloc has 36 seats after deals with the Democrats and Yisrael Beytenu; the October election left Netanyahu's bloc on 53 seats. Euronews reports the two sides agreed to meet on Sunday.",
+      "Reactions split along familiar lines: Yair Lapid called the offer a 'transparent con', Yair Golan said Netanyahu had lost, Bezalel Smotrich welcomed it and offered to act as guarantor, and a United Torah Judaism official complained the ultra-Orthodox were being abandoned. Separately, Ra'am leader Mansour Abbas told Channel 12 his party regards Hamas as a terror organisation and confirmed he co-sponsored a Knesset bill saying so, removing a key obstacle to Arab support for an Eisenkot government."
     ],
-    why: "South Africa's economic heartland is now run by a thin, ideologically mixed coalition, while the DA sits in opposition in the cities and in government nationally, a tension that will test the GNU.",
+    why: "Whether Netanyahu stays, shares or loses power will set Israel's course on Gaza, Iran and Lebanon, which shapes oil prices and the diplomatic backdrop to South Africa's genocide case at the ICJ.",
     sources: [
-      { name: "EWN", url: "https://www.ewn.co.za/2026/11/27/herman-mashaba-elected-new-mayor-of-johannesburg" },
-      { name: "Reuters (via Yahoo News)", url: "https://www.yahoo.com/news/politics/articles/johannesburg-picks-mashaba-mayor-anc-174140407.html" },
-      { name: "BusinessTech", url: "https://businesstech.co.za/news/government/885687/herman-mashaba-defeats-helen-zille-to-be-elected-mayor-of-johannesburg/" }
+      { name: "Jerusalem Post", url: "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389" },
+      { name: "The Telegraph (via Yahoo News)", url: "https://www.yahoo.com/news/politics/articles/netanyahu-offers-step-down-173451182.html" },
+      { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness" }
     ]
   },
   numbers: [
-    { k: "Joburg mayoral vote", v: "170–97", n: "Mashaba (ActionSA) over Zille (DA) on Friday" },
-    { k: "SA credit rating", v: "BB+", n: "S&P upgrade from BB, outlook stable; rand debt to BBB-" },
-    { k: "Brent crude", v: "$95.44", n: "Friday settle, down 1.2% but up about 3% on the week; OPEC+ meets Sunday" },
-    { k: "S&P 500", v: "7,297", n: "Up 1.6% on Friday and 5.6% for the week" },
-    { k: "Congo Ebola", v: "12,000+", n: "Cases, with over 5,900 deaths, to 24 Nov; still a PHEIC (WHO)" }
+    { k: "Victoria election", v: "50+ of 88", n: "Projected Coalition seats; Labor on track for about five (ABC count)" },
+    { k: "ANC local vote", v: "30.76%", n: "Down from 45.59% in 2021, the figure Mbeki raised at Saturday's funeral" },
+    { k: "Rand", v: "R17.37/$", n: "Friday; about 5% down in November, its worst November since 2001" },
+    { k: "Iran rial", v: "≈2.99m/$", n: "Record low on the open market on Saturday (Bon-bast via Times of Israel)" },
+    { k: "Congo Ebola", v: "12,021", n: "Confirmed cases and 5,904 deaths since mid-May (DRC data to 27 Nov)" }
   ],
   sections: [
     {
       id: "conflicts", name: "Wars & Conflicts",
       stories: [
         {
-          kicker: "Iran war · Blockade",
-          headline: "US aircraft disable a ship leaving Iran as Tehran vows it will not let the blockade stand",
-          dek: "Central Command said precision munitions struck the stern of the Palau-flagged Pacific Archer in the Gulf of Oman after it left Bandar Abbas; the civilian crew was unharmed.",
-          body: [
-            "It was the first such strike since Iranian officials pledged to break the US naval blockade, reimposed in July. Mohammad Mokhber, an adviser to Supreme Leader Mojtaba Khamenei, said Iran would neither reopen the Strait of Hormuz nor accept the blockade, and navy commander Shahram Irani claimed Iranian ports were active and escorts under way, without giving details. Iranian media separately claimed commandos had retaken two tankers seized by the US; CENTCOM had not responded and the claim is unverified.",
-            "President Trump said victory would come 'whenever I want it to be', and that he was giving Iran a chance to make a deal by the new year, while doubting it would take it."
-          ],
-          why: "Each escalation around Hormuz keeps Brent in the mid-$90s, which feeds into South Africa's monthly fuel price adjustment.",
-          sources: [
-            { name: "Reuters (via Investing.com)", url: "https://www.investing.com/news/commodities-news/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-5053767" },
-            { name: "CBS News (live updates)", url: "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/" }
-          ]
-        },
-        {
-          kicker: "Kuwait attack · New",
-          headline: "Italy says the drone that killed two technicians in Kuwait was Iranian-made; Tehran offers a joint inquiry",
-          dek: "Foreign Minister Antonio Tajani said Kuwait's investigation found the drone was made in Iran. Iran's Abbas Araghchi denies Iranian forces launched it and called the attack suspicious.",
-          body: [
-            "The dead were Rheinmetall Italia engineers Antonio Saccoccio, 65, and Emanuele Lo Russo, 36, who were servicing Skyguard air-defence antennas for the Kuwaiti army. Tajani noted that Iran-backed militias also use such drones; the Kuwaiti finding has not been independently verified. Araghchi phoned his Kuwaiti and Italian counterparts to propose a joint investigation, and Iran's military called it a 'false flag'.",
-            "Kuwait condemned what it called Iran's continuing aggression and reserved the right to respond. European Commission President Ursula von der Leyen blamed Iran and called for more pressure on Tehran. Analysts quoted by Al Jazeera suggested an Iraqi armed faction using Iranian-built drones as the main alternative suspect."
-          ],
-          why: "European casualties raise pressure on the EU to harden its stance on Iran, with knock-on effects for oil prices and shipping that South Africa feels directly.",
-          sources: [
-            { name: "Il Sole 24 Ore", url: "https://en.ilsole24ore.com/art/israeli-air-strikes-kill-8-people-in-gaza-AJOwSBTC" },
-            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility" }
-          ]
-        },
-        {
           kicker: "Ukraine war",
-          headline: "Russian drones cut power in six Ukrainian regions as Trump says a peace deal could come quickly",
-          dek: "Russia launched 155 drones overnight into Friday and attacks over the past day killed six people; Zelensky again warned of an imminent mass strike.",
+          headline: "Russian strike kills seven at a Nizhyn business as Moscow says it downed over 1,200 Ukrainian drones in a night",
+          dek: "Russian attacks killed at least 10 people across Ukraine over the past day, while Ukraine sent one of its largest drone waves of the war towards Russia and hit refineries and pipeline hubs.",
           body: [
-            "Ukraine's air force said 110 drones were downed or suppressed, with impacts at 27 locations. Deputy energy minister Artem Nekrasov said strikes on substations left consumers in six oblasts temporarily without power, with Dnipropetrovsk and Kherson hardest hit; deaths were reported in Kharkiv, Kherson, Zaporizhzhia, Donetsk, Dnipropetrovsk and Odesa regions.",
-            "Trump said he had pressed Vladimir Putin to halt military aggression in Europe and called a deal a 'strong possibility', after briefing NATO's Mark Rutte at Mar-a-Lago. Ukraine has stepped up attacks on Russian refineries and vessels, which the Kremlin called a dangerous trend."
+            "Seven people died and seven were injured when a strike hit a civilian enterprise in Nizhyn, Chernihiv region; a woman was killed in Kyiv, where Mayor Vitali Klitschko warned of power and water disruptions after a critical infrastructure facility was hit. Ukraine's air force said Russia launched 162 drones overnight into Saturday, 74 of them jet-powered, and that 141 were intercepted.",
+            "Russia's defence ministry claimed 1,246 Ukrainian drones were shot down overnight, without saying how many were launched; Moscow's mayor said more than 460 approached the capital region. Ukraine said it struck the Novoshakhtinsk refinery in Rostov region for the second time in five days, plus crude oil pumping stations in Samara and Bashkortostan. Kremlin-installed officials said a Ukrainian drone killed a nurse and a driver in occupied Zaporizhzhia."
           ],
-          why: "A winter campaign against Ukraine's grid coincides with Europe's failure this week to agree Kyiv's 2027 loan.",
+          why: "Mutual strikes on energy infrastructure are intensifying as US mediation stalls, keeping pressure on European energy markets and grain shipping that affect African food prices.",
           sources: [
-            { name: "Kyiv Independent", url: "https://kyivindependent.com/russian-attacks-kill-6-injure-25-across-ukraine-over-past-day-power-outages-across-6-oblasts/" },
-            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back" }
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10" },
+            { name: "Kyiv Independent", url: "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/" },
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-" }
           ]
         },
         {
-          kicker: "Saudi Arabia · Yemen",
-          headline: "Houthi strike on Aramco's Jazan refinery kills a worker and halts some operations",
-          dek: "Saudi Arabia's energy ministry said a hostile projectile set the 400,000-barrel-a-day plant on fire; the Saudi-led coalition blamed the Houthis and hit a launch site in Hodeidah.",
+          kicker: "Iran war · Iraq",
+          headline: "Tehran warns Baghdad not to become a 'tool of Trump' as Iraq shuts border crossings and the rial nears 3 million to the dollar",
+          dek: "Supreme Leader adviser Mohammad Mokhber warned Iraq after it closed crossings under US pressure to seal Iran's land borders; Iran's currency hit a record low on Saturday.",
           body: [
-            "A Nepalese worker was killed and several others were injured. The coalition warned of a 'firm military response' to attacks on civilian infrastructure, and the Times of Israel reported Saudi strikes killed 11 people in Yemen the following day. The Houthis had claimed attacks on Ras Tanura and the ports of Jeddah and Jazan a day earlier; Yemen's war reignited in July as a spillover from the US-Iran conflict."
+            "Iraq has closed several crossings, including the Kurdish-run Bashta crossing with Iran, as Prime Minister Ali al-Zaidi moves border posts and oilfields under federal control to curb oil smuggling, much of it to Iran. President Trump praised the effort, and Treasury Secretary Scott Bessent announced new sanctions aimed at Iran's shadow banking networks. Kurdish authorities say the takeover infringes their constitutional powers, and thousands protested in Erbil.",
+            "Open-market rates put the rial at about 2.99 million to the dollar, and official data show October consumer prices up 88.7% year on year, with food up 112.6%. Separately, the Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at Al Shuqaiq in Jazan, home to major desalination and power plants."
           ],
-          why: "Attacks on Saudi refining, on top of Hormuz, are a big reason oil posted its first weekly gain of the month.",
+          why: "Squeezing Iran's land routes widens the blockade beyond the sea lanes, prolonging the oil-price risk that drives South Africa's fuel costs.",
           sources: [
-            { name: "Jerusalem Post", url: "https://www.jpost.com/middle-east/article-916252" },
-            { name: "Arab News", url: "https://www.arabnews.com/saudi-arabia/houthi-attack-on-saudi-arabias-jazan-refinery-kills-nepali-worker-3014153" },
-            { name: "Times of Israel (live blog)", url: "https://www.timesofisrael.com/liveblog-november-27-2026/" }
+            { name: "Times of Israel", url: "https://www.timesofisrael.com/iran-warns-iraq-not-to-be-tool-of-us-blockade-efforts-amid-oil-smuggling-crackdown/" },
+            { name: "Jerusalem Post", url: "https://www.jpost.com/middle-east/iran-news/article-916347" },
+            { name: "The National", url: "https://www.thenationalnews.com/news/mena/2026/11/27/iraqs-government-closes-two-border-crossing-with-iran-and-syria/" }
+          ]
+        },
+        {
+          kicker: "Gaza",
+          headline: "Israeli strike kills two guards at an MSF clinic in Gaza City; Israel says they were Hamas members",
+          dek: "Doctors Without Borders says the men were watchmen killed by a direct hit on a clearly marked clinic whose location it had shared; the Israeli military says both were Hamas operatives, one a former artillery commander.",
+          body: [
+            "MSF said 17 of its colleagues have now been killed in Gaza and that it was devastated and outraged. The Israeli military said the pair were helping rebuild militant capabilities in breach of the ceasefire, that no hospital was targeted and that steps were taken to limit civilian harm; neither account could be independently verified. Israel's security cabinet is reportedly due to discuss advancing Trump's Gaza plan after months of delay."
+          ],
+          why: "Attacks affecting medical facilities remain central to the international legal scrutiny of the Gaza war, including South Africa's ICJ case.",
+          sources: [
+            { name: "dpa (via Yahoo News)", url: "https://www.yahoo.com/news/world/articles/two-msf-guards-killed-gaza-011854425.html" },
+            { name: "Times of Israel (live blog)", url: "https://www.timesofisrael.com/liveblog-november-28-2026/" },
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff" }
           ]
         }
       ]
@@ -310,40 +298,53 @@ const EDITION = {
       id: "politics", name: "World Politics",
       stories: [
         {
-          kicker: "European Union · Ukraine",
-          headline: "EU summit ends without a budget deal, leaving Ukraine's €45 billion loan in limbo until mid-December",
-          dek: "After more than 12 hours of talks, Council President António Costa said leaders had not reached agreement on the 2028-2034 budget; they will try again on 17-18 December.",
+          kicker: "Australia · Victoria",
+          headline: "Labor is swept from power in Victoria as Jess Wilson's Coalition wins a landslide",
+          dek: "After 12 years of Labor rule the Liberal-led Coalition is on track for more than 50 of 88 lower-house seats, with Labor projected to keep only about five; Premier Ben Carroll lost his own seat.",
           body: [
-            "Costa says 24 of 27 countries back the Ukraine loan for 2027, but Czechia, Hungary and Slovakia still have to be won over, and Bulgaria wants its share limited to economic needs. Germany's Friedrich Merz has tied the budget to the loan and said he wants to be 'home by Christmas'; Emmanuel Macron, facing elections in April, said France will not negotiate beyond 31 December or accept further cuts. Hungary's Péter Magyar reported 'zero results', and Ireland opposes a proposed digital services levy."
+            "ABC analysts put Labor's primary vote at roughly 15-19%, with One Nation's up about 23 points in early counting; One Nation won its first lower-house seat, Kalkallo, and is projected to take several upper-house seats. The Greens had one of their best results, gaining seats such as Footscray and Pascoe Vale. Carroll, premier for 123 days, accepted full responsibility and conceded to Wilson, who becomes the first woman to win the premiership at a Victorian election and promised a 'fresh start' focused on the state's debt."
           ],
-          why: "The EU is South Africa's largest trading partner, and a stalled budget delays decisions on development and trade spending as well as Ukraine.",
+          why: "The rout of a long-serving centre-left government and the rise of an anti-immigration party echo the fragmentation seen in South Africa's own local elections this month.",
           sources: [
-            { name: "AP (via PBS NewsHour)", url: "https://pbs.org/newshour/world/a-ukraine-loan-is-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again" },
-            { name: "Euromaidan Press", url: "https://euromaidanpress.com/2026/11/27/eu-leaders-push-ukraines-e45-billion-loan-to-december-as-three-of-27-states-hold-out-germanys-merz-ties-the-blocs-budget-to-it/" }
+            { name: "ABC News (Australia)", url: "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038" },
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state" }
           ]
         },
         {
           kicker: "Spain · Election",
-          headline: "Spain's campaign closes with Sánchez banking on a late left-wing surge to stop a PP-Vox government",
-          dek: "Polls tip Alberto Núñez Feijóo's Popular Party to win most seats on Sunday, possibly relying on Vox, which could double its seats, though some show the gap narrowing.",
+          headline: "Spain votes today with Feijóo's Popular Party favoured and Vox poised to decide who governs",
+          dek: "Polls open at 09:00 and close at 20:00 local time; 38.6 million Spaniards are eligible to choose 350 deputies and 209 senators in the snap election called by Pedro Sánchez.",
           body: [
-            "Pedro Sánchez held his final rally in Madrid, Feijóo in Seville and Vox's Santiago Abascal in Valencia. Sánchez has campaigned on housing, his defence of immigration and his clashes with Donald Trump and Israel; the PP blames him for rising housing costs and corruption scandals, and Vox has focused on immigration after a large influx into Ceuta in July. Analysts expect turnout near 78%; provisional November inflation of 4.1% has added to cost-of-living worries. The snap vote was called after the right rejected housing decrees in October."
+            "Saturday was a legally mandated 'reflection day' with no campaigning. About 1.6 million people are voting in a general election for the first time and 2.6 million live abroad. The government will publish turnout at 14:30 and 18:30 and give a provisional-results briefing at 22:30 (23:30 SAST). Polls have shown the PP winning most seats but likely needing Vox, while Sánchez hopes for a late left-wing rally."
           ],
-          why: "A right-wing government in Madrid would shift EU positions on migration and the Middle East, where Sánchez has been a leading critic of Israel.",
+          why: "A PP-Vox government would make Spain the latest large EU state to move right on migration and the Middle East, shifting the bloc's balance on issues where South Africa often aligns with Madrid's current stance.",
           sources: [
-            { name: "AFP (via RTÉ)", url: "https://www.rte.ie/news/2026/1127/1600889-sanchez-spain-elections/" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent" }
           ]
         },
         {
-          kicker: "Israel · Coalition",
-          headline: "Netanyahu reportedly weighs offering Eisenkot the top job in a rotation as Ra'am moves to recognise Hamas as a terror group",
-          dek: "Ra'am leader Mansour Abbas is reportedly ready to label Hamas a terrorist organisation, a step that could open a path into an Eisenkot-led government.",
+          kicker: "Falklands · Law of the Sea",
+          headline: "Tribunal rejects Argentina's bid to halt the Sea Lion oil project off the Falklands",
+          dek: "The International Tribunal for the Law of the Sea voted 18-3 against suspending the $2.1 billion project, saying Argentina's claims could not be resolved without deciding sovereignty, which lies outside its jurisdiction.",
           body: [
-            "Israeli media reported that Ra'am has pledged to back an Eisenkot government's security decisions and is seeking cabinet posts; Likud and Defence Minister Israel Katz called the move a deception. Eisenkot has reportedly promised not to form a unity government without the consent of Avigdor Liberman and Yair Golan, while Netanyahu, with limited options, was said to be preparing a rotation offer. Eisenkot's mandate expires in about nine days unless President Herzog extends it. Separately, the security cabinet was reportedly due to discuss advancing Trump's Gaza plan under US pressure."
+            "Britain welcomed the ruling and reaffirmed its sovereignty over the islands and surrounding waters. President Javier Milei's office said it respected but disagreed with the decision and would pursue the case before a separate arbitration panel; Argentina also opened sanctions proceedings against five people or companies linked to the project, which is being developed by Rockhopper Exploration and Israel's Navitas Petroleum. Drilling is due to start in March 2027."
           ],
-          why: "Who governs Israel will shape Gaza and Iran policy, the backdrop to South Africa's genocide case at the ICJ.",
+          why: "It clears an immediate legal hurdle for new South Atlantic oil production, while the wider sovereignty dispute heads for years more arbitration.",
           sources: [
-            { name: "Times of Israel (live blog)", url: "https://www.timesofisrael.com/liveblog-november-27-2026/" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands" },
+            { name: "Times of Israel (live blog)", url: "https://www.timesofisrael.com/liveblog-november-28-2026/" }
+          ]
+        },
+        {
+          kicker: "Migration · Greece",
+          headline: "More than 1,100 migrants reach Crete and Gavdos in two days as two die on the Libya route",
+          dek: "Greek coastguard figures reported by AP show over 1,100 arrivals between Friday morning and Saturday afternoon; rescuers found two people unconscious on Gavdos.",
+          body: [
+            "More than 23,000 migrants had reached Crete and nearby islands this year by early November, and at least 22 died earlier this month trying to reach southern Greece from Libya. The International Organization for Migration says the rise has exposed gaps in search-and-rescue capacity. Greece is among five European states backing a proposed return hub in Rwanda for rejected asylum seekers."
+          ],
+          why: "Europe's hardening migration politics, from Athens to Madrid, increasingly involve deals with African states.",
+          sources: [
+            { name: "Euronews (with AP)", url: "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days" }
           ]
         }
       ]
@@ -352,41 +353,56 @@ const EDITION = {
       id: "sa-politics", name: "South African Politics",
       stories: [
         {
-          kicker: "eThekwini · KwaZulu-Natal",
-          headline: "MK's Mxolisi Phakathi becomes Durban mayor in an ANC deal that rattles KZN's provincial coalition",
-          dek: "Phakathi beat the DA's Haniff Hoosen 139-79; MK took the deputy mayoralty and the ANC the speakership, despite a last-minute DA offer to give the ANC the mayor's chain.",
+          kicker: "ANC · Mbeki",
+          headline: "Mbeki uses Mlambo-Ngcuka's funeral to confront the ANC over its collapse; Ramaphosa says it is 'not the platform'",
+          dek: "At the state funeral in eXesi, Eastern Cape, the former president traced the ANC's fall from about 70% in 2004 to about 30% in this month's local elections and said the party must ask how it happened.",
           body: [
-            "MK has 86 of 223 seats, the DA 57, the ANC 37 and the IFP 15; smaller parties including ActionSA also backed Phakathi. Daily Maverick reports ANC national leaders overruled provincial leaders who preferred a deal with the DA and IFP. MK-ANC arrangements have also produced MK mayors in Pietermaritzburg, Newcastle and Richards Bay.",
-            "The DA's Martin Meyer called handing Durban to MK a disaster but said KZN's ANC-DA-IFP provincial government remains stable; MK's Nhlamulo Ndhlela called it a house of cards. One of MK's executive committee members, Sduduzo Khuzwayo, is an accused in the R320-million Durban Solid Waste corruption trial."
+            "Mbeki said Phumzile Mlambo-Ngcuka, deputy president from 2005 to 2008, would have wept at the decline, blamed a sense of comfort among leaders and said many who wear ANC T-shirts are not really the ANC. He credited her with leading the Asgisa growth and Jipsa skills initiatives. The Citizen notes the party's local vote share fell from 45.59% in 2021 to 30.76%, a result Fikile Mbalula called a catastrophe.",
+            "Ramaphosa, speaking from the same podium, said the issues were important but belonged in party structures, and that any discussion should start with where the problems began. Mbalula had said on Friday that 'telling the ANC through the press' does not build the organisation. Earlier this month Mbeki said on a podcast that Ramaphosa was right to offer to step down, if reports of that offer were true."
           ],
-          why: "The deal puts MK in charge of a city with chronic water outages and raises the stakes for KZN's R150-billion-plus provincial government.",
+          why: "An open clash between two ANC presidents, days after the party handed metros to ActionSA and MK, signals a deepening fight over its direction before its 2027 elective conference.",
           sources: [
-            { name: "Daily Maverick", url: "https://www.dailymaverick.co.za/article/2026-11-27-anc-deal-gets-mk-mayor-elected-in-ethekwini-realigning-kzn-politics/" }
+            { name: "The Citizen", url: "https://www.citizen.co.za/news/not-the-platform-ramaphosa-responds-to-mbeki-at-mlambo-ngcukas-funeral/" },
+            { name: "EWN", url: "https://www.ewn.co.za/mlambo-ngcuka-funeral-mbeki-slams-anc-decline-ramaphosa-fires-back" },
+            { name: "TimesLIVE", url: "https://www.timeslive.co.za/news/2026-11-28-mbeki-raises-ancs-waning-support-at-funeral/" }
           ]
         },
         {
-          kicker: "Nelson Mandela Bay",
-          headline: "DA's Retief Odendaal returns as Nelson Mandela Bay mayor at the head of a six-party coalition",
-          dek: "Odendaal beat the Patriotic Alliance's Bradley Murray 63-55. The ACDP's Lance Grootboom is deputy mayor and the DA holds the speakership.",
+          kicker: "Courts · Johannesburg",
+          headline: "High Court gags Zille from claiming Malema controlled Johannesburg tenders under Mashaba",
+          dek: "The Johannesburg High Court granted Julius Malema an interim interdict barring DA federal chair Helen Zille from repeating claims that he improperly influenced city tenders and appointments, with costs.",
           body: [
-            "The DA, with 53 of 120 seats, governs with the UDM, FF Plus, ActionSA, ACDP and PAC. Odendaal warned the city could run short of cash to pay salaries and Eskom from March after losing nearly R3 billion in reserves in three years. ANC regional chair Babalwa Lobishe predicted the coalition would not last a year."
+            "Zille may not say Malema instructed former mayor Herman Mashaba to appoint Shadrack Sibiya to head the city's anti-corruption unit, or that he controlled City Power or dictated fleet tenders. She argued the application was an attempt to suppress political speech and that years of media reports support her claims. The order stands until the defamation case is finally decided; no date has been set. The ruling came on the same day Mashaba was elected mayor with EFF support."
           ],
-          why: "It is now the DA's only metro outside Cape Town, and a test of whether it can stabilise a near-insolvent city.",
+          why: "The case will test where robust political speech ends and defamation begins, just as the EFF becomes part of Johannesburg's governing coalition.",
           sources: [
-            { name: "Daily Maverick", url: "https://www.dailymaverick.co.za/article/2026-11-27-das-retief-odendaal-seizes-mayoral-crown-in-multiparty-coalition-deal/" },
-            { name: "The Herald", url: "https://theherald.co.za/politics/2026-11-27-new-mayor-odendaal-vows-to-turn-around-city-s-fortunes/" }
+            { name: "EWN", url: "https://www.ewn.co.za/2026/11/27/joburg-high-court-hands-helen-zille-gag-order-over-malema-tender-claims" },
+            { name: "The Citizen", url: "https://www.citizen.co.za/news/in-case-you-missed-it-malema-mocks-zille-siu-on-558-650-trns-albertinia-wildfire/" }
           ]
         },
         {
-          kicker: "ANC · Coalition terms",
-          headline: "Mbalula says the ANC will publish its coalition accord so residents can hold councillors to account",
-          dek: "At Friday's delayed briefing the ANC secretary-general said the Municipal Co-operation Accord for 2026-2031 and a 12-point minimum programme would be made public.",
+          kicker: "SIU · Home Affairs",
+          headline: "SIU flags 558,650 traffic register numbers for cancellation and warns of abuse of NSFAS and the RAF",
+          dek: "The Special Investigating Unit found irregularities in how the numbers were issued, and a Home Affairs check matched only 2.7% of over a million TRN holders to the immigration identification system.",
           body: [
-            "The minimum standards include support for indigent households, timely supplier payments, public ownership of water and sanitation and accountability for poor audits. Mbalula urged municipalities to publish 100-day commitments and said councillors must report to residents every three months."
+            "Home Affairs checked 1,072,258 TRNs issued between 2000 and July 2023; 747,350 did not match the visa adjudication system. Nine cellphone numbers were linked to 2,458 applications, and luxury cars including 31 Bentleys and 21 Lamborghinis were registered without finance. Some TRN holders applied for NSFAS or Road Accident Fund benefits, and some linked entities are on the state's Central Supplier Database. The SIU wants a central system to track TRN-linked applications across Transport, Home Affairs, Higher Education and Treasury."
           ],
-          why: "Publishing the terms would let voters judge the new metro governments against their own promises, something past coalitions rarely allowed.",
+          why: "TRNs, meant for foreigners without South African IDs, appear to have become a back door into state benefits and procurement, a leak the SIU says needs a joined-up fix.",
           sources: [
-            { name: "Sowetan", url: "https://www.sowetan.co.za/politics/2026-11-27-five-things-to-know-about-ancs-coalition-talks-progress/" }
+            { name: "The Citizen", url: "https://www.citizen.co.za/news/558-650-trns-identified-siu-flags-foreign-nationals-possible-abuse-of-nsfas-and-raf/" },
+            { name: "The Witness", url: "https://witness.co.za/news/2026/11/28/siu-flags-luxury-cars-worth-millions-in-traffic-register-probe/" }
+          ]
+        },
+        {
+          kicker: "Madlanga commission",
+          headline: "Madlanga commission sees messages showing a murdered woman was threatened before her death",
+          dek: "Witness T says Tamryn Raju, shot at her home last week, was killed after trying to expose an alleged syndicate run by her relative, Durban tow-truck operator Clive Naicker.",
+          body: [
+            "The commission, which is probing alleged criminal infiltration of the police and justice system, was shown messages in which Raju was threatened. Witness T told the inquiry he has received many death threats for testifying against Naicker. The allegations have not been tested in court and Naicker's response was not reported."
+          ],
+          why: "A witness-linked killing raises hard questions about protection for people who testify before the inquiry.",
+          sources: [
+            { name: "EWN", url: "https://www.ewn.co.za/2026/11/27/madlanga-commission-sees-messages-showing-victim-being-threatened-before-her-murder" }
           ]
         }
       ]
@@ -395,27 +411,40 @@ const EDITION = {
       id: "climate", name: "Climate & Environment",
       stories: [
         {
-          kicker: "South Africa · Weather",
-          headline: "Level 4 storm warning for Durban and northern KwaZulu-Natal today",
-          dek: "The weather service warns of severe thunderstorms with fast-flowing water and fallen trees blocking roads in Durban, Richards Bay, Hluhluwe, Pietermaritzburg and parts of the South Coast.",
+          kicker: "South Africa · Fire and storms",
+          headline: "Albertinia wildfire jumps the R325 as storms threaten seven provinces",
+          dek: "A wildfire near Albertinia in the Garden Route crossed the R325 and moved towards the Gourits River on Saturday; firefighters protected all structures and the road reopened in the afternoon.",
           body: [
-            "A level 2 warning covers inland KZN and parts of the Free State, including Bloemfontein, with the system moving towards Rustenburg and Hartbeespoort. On Friday, level 2 warnings applied to large parts of the Eastern Cape and Free State and southern Gauteng."
+            "Shifting winds hampered crews and raised fears the fire could spread further south along the river. The weather service has warned of severe thunderstorms with hail and possible flooding over central and eastern parts of the country this weekend, while western areas stay hotter and drier, with extremely high fire danger flagged in parts of the Eastern Cape."
           ],
-          why: "Flash flooding in eThekwini has repeatedly cost lives and damaged water infrastructure; trauma and casualty services should expect a busy weekend.",
+          why: "Fire in the west and floods in the east on the same weekend is the pattern emergency and trauma services across the country are being told to prepare for this summer.",
           sources: [
-            { name: "BusinessTech", url: "https://businesstech.co.za/news/lifestyle/886633/level-4-severe-weather-warning-for-south-africa-including-thunderstorms-and-possible-flooding/" }
+            { name: "The Citizen", url: "https://www.citizen.co.za/news/in-case-you-missed-it-malema-mocks-zille-siu-on-558-650-trns-albertinia-wildfire/" },
+            { name: "TimesLIVE", url: "https://www.timeslive.co.za/news/south-africa/2026-11-27-saws-warns-of-thunderstorms-flooding-and-extreme-heat-heading-into-the-weekend/" }
           ]
         },
         {
-          kicker: "Water · Research",
-          headline: "Record heat drained the world's rivers and lakes in 2023 and 2024, a Science study finds",
-          dek: "Global river discharge ran about 5.7% below average and the active volume of lakes and reservoirs fell by up to 9.5%, the sharpest two-year drop since 1991.",
+          kicker: "Spain · Pollution risk",
+          headline: "Capsized tanker with 7,000 tonnes of diesel to be towed to Cartagena despite regional objections",
+          dek: "Spain's transport ministry says the Maltese-flagged Med Emre, which capsized between Valencia and Ibiza on Wednesday, will be towed on its side to Cartagena; its chief engineer died.",
           body: [
-            "The team led by Günter Blöschl of TU Wien combined gauges from 150 large basins with satellite data on more than 1.2 million lakes. South America was hit hardest as El Niño and a hot North Atlantic pushed rain away from land, even though the atmosphere held more moisture overall. Flows recovered towards normal in 2025, but the authors warn that warming makes water availability swing more sharply, even where supplies were thought reliable."
+            "The fuel has been contained so far, but Murcia's regional president warns of risks to ten protected areas near Cartagena and to the Escombreras industrial valley, and wants another port chosen. Unloading the diesel and righting the ship will take several weeks; the harbourmaster blamed waves of over four metres and possibly open inspection hatches."
           ],
-          why: "With another strong El Niño under way, the findings are directly relevant to southern Africa's dam levels this summer.",
+          why: "A reminder of the spill risk South Africa's own coast faces as more tankers divert round the Cape to avoid Hormuz and the Red Sea.",
           sources: [
-            { name: "TU Wien (on the Science paper)", url: "https://www.eurekalert.org/news-releases/1153416" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill" }
+          ]
+        },
+        {
+          kicker: "Wildlife · Ocean warming",
+          headline: "Critically endangered leatherbacks are nesting in Ecuador, far south of their usual beaches",
+          dek: "Researchers documented unprecedented leatherback nesting on Ecuadorian beaches in 2025-26, more than 1,600 km from traditional sites in Mexico and Costa Rica, possibly in search of cooler water.",
+          body: [
+            "Over 45 years of records show nesting there rose during cooler La Niña years. Hatching success matched established sites; one tracked female had 134 of 146 eggs hatch. The eastern Pacific population has fallen by over 90% since the 1980s. The peer-reviewed study appeared in Chelonian Conservation and Biology."
+          ],
+          why: "It is a rare sign of a marine species shifting its range as oceans warm, something also being watched in leatherbacks that nest in northern KwaZulu-Natal.",
+          sources: [
+            { name: "Simon Fraser University (via ScienceDaily)", url: "https://www.sciencedaily.com/releases/2026/11/261127203623.htm" }
           ]
         }
       ]
@@ -424,39 +453,27 @@ const EDITION = {
       id: "science", name: "Science",
       stories: [
         {
-          kicker: "Reproductive biology",
-          headline: "Engineered 'molecular glue' keeps chromosomes together in aged mouse eggs",
-          dek: "Max Planck researchers report in Science that a designed protein, TALhesin, raised the share of correctly connected chromosomes in old mouse eggs from 47% to 74%.",
+          kicker: "Astronomy",
+          headline: "A rare nearby type Ia supernova may reveal what makes white dwarfs explode",
+          dek: "SN 2026ahvu in the galaxy NGC 1433, perhaps 50 million light-years away or less, was caught before it peaked, giving astronomers an unusually early, close look at a cosmic 'standard candle'.",
           body: [
-            "The team under Melina Schuh built a protein that tethers sister chromatids near the chromosome centre and releases them only at fertilisation, compensating for the age-related loss of cohesin that drives aneuploidy. It has been adapted to bind human chromosomes but not yet tested in human eggs. Outside experts note that safety studies and regulatory review would be needed, and that most IVF eggs have already passed the first meiotic division."
+            "It was spotted on 2 November, classified within a day and imaged by Gemini South. A preliminary analysis posted to arXiv, not yet peer reviewed, suggests the exploding white dwarf was under 100 million years old, young for such events. The proximity may finally show whether these blasts are triggered by a second white dwarf or a still-burning companion star."
           ],
-          why: "Maternal-age aneuploidy is the main cause of IVF failure and miscarriage in older women, so this is one to watch, though it is a preclinical mouse result.",
+          why: "Type Ia supernovae underpin measurements of the universe's expansion, so understanding them better sharpens a key cosmological ruler.",
           sources: [
-            { name: "STAT", url: "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/" }
+            { name: "Science News", url: "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf" }
           ]
         },
         {
-          kicker: "Geology",
-          headline: "Deepest explosive volcanic eruption yet found, 6 km down in the Mariana Trench",
-          dek: "An international team led by Robert Stern recovered pyroclastic rock and volcanic glass near the Challenger Deep, reporting in Frontiers in Earth Science.",
+          kicker: "Biomechanics",
+          headline: "X-rays reveal the narwhal's tusk is built like a rope of opposing helices",
+          dek: "A team led by the Paul Scherrer Institute found the tusk's outer layer twists one way and the collagen in its dentin the other, helping it resist twisting forces.",
           body: [
-            "The robotic vehicle Jason collected the samples at about 6,148 metres, inside the trench itself rather than in the volcanic arc 200-300 km away where such eruptions are expected. The rocks look geologically recent but are undated, and the vents have not been found; the researchers are now studying how an explosive eruption is possible under such pressure."
+            "Using synchrotron X-ray tensor tomography, the researchers mapped the orientation of collagen fibres and mineral crystals through the tusk. The results, published in Nature Communications, could inform the design of tough, twist-resistant materials."
           ],
-          why: "It challenges assumptions about where and how deep-sea volcanism happens at subduction zones.",
+          why: "Nature's composite structures keep offering templates for engineering, including medical implants that must survive repeated loading.",
           sources: [
-            { name: "Reuters (via GMA News)", url: "https://gmanetwork.com/news/scitech/science/1011013/evidence-of-deepest-explosive-volcanic-eruption-found-in-pacific-trench/story" }
-          ]
-        },
-        {
-          kicker: "Spaceflight",
-          headline: "Cygnus XL cargo ship set to launch to the space station on Sunday",
-          dek: "NASA says preparations are on track for Northrop Grumman's CRS-25 mission on a Falcon 9 from Cape Canaveral at 17:47 SAST on 29 November.",
-          body: [
-            "The spacecraft carries about 11,000 pounds (5 tonnes) of supplies and experiments; a backup window opens on Monday."
-          ],
-          why: "Routine resupply keeps the station's research programme running as it heads into its final years.",
-          sources: [
-            { name: "NASA", url: "https://nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch" }
+            { name: "Paul Scherrer Institute (via ScienceDaily)", url: "https://www.sciencedaily.com/releases/2026/11/261126063316.htm" }
           ]
         }
       ]
@@ -465,43 +482,41 @@ const EDITION = {
       id: "health", name: "Health & Medicine",
       stories: [
         {
-          kicker: "NHI · Constitutional Court",
-          headline: "Constitutional Court dismisses two challenges to the NHI Act, one by a single vote",
-          dek: "The court unanimously rejected the Board of Healthcare Funders' case and split 6-5 on Western Cape Premier Alan Winde's, both about Parliament's public participation, not the Act's substance.",
+          kicker: "Gauteng · Tembisa Hospital",
+          headline: "Gauteng health admits staffing, surgical backlogs and supply gaps after a Tembisa intern's viral plea",
+          dek: "A first-year intern described exhausting shifts, patients waiting days for admission and weeks for surgery, and shortages of basics such as needles and nasogastric tubes; the department acknowledged the problems.",
           body: [
-            "The court found Parliament did not have to give the detailed cost and funding estimates the BHF wanted. In the Western Cape case, Justice Jody Kollapen's majority held that all provinces had a fair chance to take part; the minority, including Chief Justice Mandisa Maya and Justice Steven Majiedt, found flaws in the NCOP process. The court said litigants can still attack the law on grounds such as irrationality, vagueness and delegation of powers.",
-            "Winde said he accepted the ruling and that many cases on the Act's substance remain; the BHF is consulting lawyers on its separate review of the president's decision to sign. The Act was signed in May 2024 but has not been implemented."
+            "Spokesperson Steve Mabona said some clinical posts have been filled and recruitment continues, procurement is being improved and support will be given to affected staff. The hospital's emergency department was damaged by fire in April 2025 and is still to be restored through a public-private partnership; it remains on diversion for priority-1 medical ambulance patients but treats walk-ins. Nationally, Health Minister Aaron Motsoaledi said last week that medicine shortages stem from Durban port congestion, the Hormuz closure and manufacturing compliance problems."
           ],
-          why: "Removing procedural hurdles shifts the NHI fight to its substance, which will decide how state and private hospitals, schemes and doctors are paid.",
+          why: "It is a frank picture of the conditions many 2027 interns will step into, and of how far supply-chain problems now reach into ward care.",
           sources: [
-            { name: "Daily Maverick", url: "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/" },
-            { name: "EWN", url: "https://www.ewn.co.za/2026/11/27/explainer-constitutional-court-dismisses-nhi-challenges-but-sharp-judicial-split-highlights-ongoing-legal-battles" }
+            { name: "TimesLIVE", url: "https://www.timeslive.co.za/news/south-africa/2026-11-27-gauteng-health-department-responds-to-viral-tembisa-hospital-intern-video/" },
+            { name: "TimesLIVE (medicine shortages)", url: "https://www.timeslive.co.za/news/south-africa/2026-11-19-motsoaledi-cites-global-local-woes-for-medicine-supply-crisis/" }
           ]
         },
         {
-          kicker: "Ebola · DRC",
-          headline: "WHO keeps Congo's Ebola emergency in place and urges faster vaccine and drug trials",
-          dek: "Over 12,000 cases and 5,900 deaths had been reported by 24 November, and WHO has verified at least 94 attacks on health care since the emergency was declared.",
+          kicker: "Ebola · Vaccines",
+          headline: "Uganda starts Africa's first trial of an mRNA vaccine against Bundibugyo Ebola, including children",
+          dek: "The Uganda Virus Research Institute and Moderna, with CEPI funding, aim to enrol 224 volunteers aged one year and older to test safety and immune response.",
           body: [
-            "Updated temporary recommendations call for accelerated but rigorous trials, safe injection practice and infection control in facilities, shorter delays from symptom onset to supportive care, and screening of travellers without needless flight restrictions. Committee chair Lucille Blumberg called for coordinated, faster case-finding.",
-            "In South Africa, the health department says there are no cases and the risk of local spread is low; 36 hospitals (24 public, 12 private) are designated for suspected patients, and any febrile illness with relevant travel or contact in the past 21 days, or unexplained and malaria-negative, should be reported to the NICD immediately."
+            "It is the vaccine's second human trial after an adult study in Canada in August, and the first to include children. There is no licensed vaccine for the Bundibugyo strain driving Congo's epidemic, which had reached at least 12,021 confirmed cases and 5,904 deaths by Thursday, according to Congolese data. Uganda's own small outbreak was declared over in July. These are early-phase safety data to come, not evidence of efficacy."
           ],
-          why: "Clinicians should keep Bundibugyo in the differential for returning travellers from the DRC and know their referral pathway.",
+          why: "A Bundibugyo vaccine is the missing tool in a regional outbreak that South African hospitals are already on standby for.",
           sources: [
-            { name: "WHO", url: "https://who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research" },
-            { name: "Spotlight", url: "https://www.spotlightnsp.co.za/2026/11/25/no-ebola-in-sa-yet-but-36-hospitals-are-on-standby/" }
+            { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa" },
+            { name: "WHO", url: "https://who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research" }
           ]
         },
         {
-          kicker: "Measles",
-          headline: "Measles deaths fall to a historic low of 72,000, but 59 countries had major outbreaks, WHO says",
-          dek: "Deaths in 2025 were 91% below 2000 levels, yet coverage is stuck at 84% for the first dose and 77% for the second.",
+          kicker: "Oncology · PFAS",
+          headline: "Two lesser-studied 'forever chemicals' linked to higher odds of liver cancer",
+          dek: "In a nested case-control study of 223 hepatocellular carcinoma cases and 223 matched controls, people in the top quarter of PFHpA or PFNA exposure had roughly 2-2.5 times the odds of HCC.",
           body: [
-            "About 10 million infections occurred in 2025. Coverage in low-income countries was 69% and 57% for the two doses, against over 90% in high-income ones; 11 outbreaks hit countries previously declared measles-free, and the Americas saw cases rise eightfold since 2000. Tedros said measles 'does not forgive complacency'."
+            "Blood was drawn on average 7.8 years before diagnosis, within the US Multiethnic Cohort. For PFHpA the association was stronger in people with high genetic risk for fatty liver disease (MASLD). The peer-reviewed paper is in Environmental Health Perspectives; as an observational study with a modest sample it shows association, not causation."
           ],
-          why: "Second-dose coverage well below the 95% herd-immunity threshold keeps outbreaks likely in African countries, including South Africa.",
+          why: "With MASLD rising alongside obesity in South Africa, environmental co-factors for HCC are worth watching, though this is not yet practice-changing.",
           sources: [
-            { name: "WHO", url: "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress" }
+            { name: "USC Keck School of Medicine (via ScienceDaily)", url: "https://www.sciencedaily.com/releases/2026/11/261127203625.htm" }
           ]
         }
       ]
@@ -510,40 +525,39 @@ const EDITION = {
       id: "economy", name: "Economy & Markets",
       stories: [
         {
-          kicker: "Ratings",
-          headline: "S&P upgrades South Africa to BB+ and lifts its rand debt to investment grade",
-          dek: "The agency raised the foreign-currency rating one notch, to one step below investment grade, with a stable outlook; Reuters reports the local-currency rating moved to BBB-.",
+          kicker: "Rand",
+          headline: "Rand heads for its worst November in 25 years despite Friday's S&P upgrade",
+          dek: "The currency traded around R17.37 to the dollar on Friday, down roughly 5% this month, after hitting its weakest in over a year on Wednesday.",
           body: [
-            "S&P cited an improving fiscal path, with a fourth straight primary surplus due in 2026, and said consolidation would continue despite the Middle East war denting growth. Treasury says debt peaked at 74.6% of GDP in 2025/26, below the 78.4% it projected in the medium-term budget. S&P expects growth of 1.3% this year and an average of 1.7% in 2027-2029, helped by electricity reforms. Fitch reviews South Africa on 11 December."
+            "Analysts point to expectations of further US rate hikes, steep falls in gold (about 11%) and platinum (about 15%) this month, investors unwinding emerging-market carry trades, and uncertainty over local coalitions after the ANC's poor election. The Reserve Bank held rates on 19 November by a 4-3 vote, with three members wanting a hike; one analyst expects a rise before late January if the rand stays weak."
           ],
-          why: "Better ratings lower government borrowing costs, which frees money for services and supports the rand.",
+          why: "A weaker rand feeds straight into fuel and imported medicine prices and raises the risk of a rate hike early next year.",
           sources: [
-            { name: "Reuters (via Investing.com)", url: "https://www.investing.com/news/economy-news/sp-lifts-south-africa-ratings-on-improving-fiscal-position-5053922" },
-            { name: "Reuters (via TradingView)", url: "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4780VV:0-s-p-raises-south-africa-foreign-currency-rating-to-bb-local-currency-rating-to-bbb/" }
+            { name: "BusinessTech", url: "https://businesstech.co.za/news/finance/886585/rand-heading-for-its-worst-november-in-25-years" }
           ]
         },
         {
-          kicker: "Oil",
-          headline: "Brent ends the week up about 3%, its first weekly gain in November, before Sunday's OPEC+ meeting",
-          dek: "Brent settled $1.13 lower at $95.44 on Friday after touching its highest since 9 November; WTI closed at $83.08.",
+          kicker: "Oil · OPEC+",
+          headline: "OPEC+ meets today and is expected to hold first-quarter output targets steady",
+          dek: "Three sources told Reuters the group has agreed in principle to leave targets unchanged, with ministers holding four meetings amid uncertainty over the Iran war and disputes over capacity estimates.",
           body: [
-            "Tanker attacks around Hormuz, the Houthi strike on Saudi Arabia's Jazan refinery and the US disabling of a blockade runner drove the weekly rise. Three sources told Reuters OPEC+ is expected to leave first-quarter output targets unchanged, while Iraq seeks a higher ceiling."
+            "Iraq is unhappy that a first-ever capacity review put it at 4.9 million barrels a day and has warned it could leave OPEC without a higher quota; Kazakhstan also wants a higher estimate. Russia's Alexander Novak says the review will be finished by year-end. The UAE has already left the group. Rystad Energy expects a global surplus of about 5 million barrels a day next year even if Gulf supply only partly recovers."
           ],
-          why: "Oil in the mid-$90s erodes the temporary fuel-levy relief South African motorists are getting.",
+          why: "With Brent near $95, any surprise from OPEC+ would flow quickly into South Africa's January fuel price adjustment.",
           sources: [
-            { name: "Reuters (via AOL)", url: "https://www.aol.com/articles/brent-trades-near-months-high-015047000.html" }
+            { name: "Reuters (via Business Recorder)", url: "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady" }
           ]
         },
         {
-          kicker: "Wall Street",
-          headline: "Wall Street rallies into the weekend as chipmakers rebound, giving the Dow its best week since 2022",
-          dek: "In a shortened post-Thanksgiving session the S&P 500 rose 1.6% to 7,297.49 and the Nasdaq 2.3%; for the week they gained 5.6% and 6.7%.",
+          kicker: "France · Ratings",
+          headline: "S&P cuts France's outlook to negative as its economy slips into recession",
+          dek: "The agency kept France at A+ but changed the outlook from stable, forecasting a 2027 deficit of 5.3% of GDP without new measures.",
           body: [
-            "Micron and Marvell jumped over 7% and Intel and AMD about 5%, and all 11 S&P sectors rose. Nvidia finished up 0.8% after an early drop and remains 37% below its October peak; Anthropic shares rose 12% to just under $92."
+            "Insee said GDP fell 0.2% in the third quarter, and the National Assembly has rejected the first part of the 2027 budget bill, which has moved to the Senate. Economy Minister Roland Lescure called it a clear warning that France needs a budget and urged 2027 presidential candidates to show how they would repair public finances."
           ],
-          why: "A calmer global risk mood tends to support emerging-market currencies such as the rand.",
+          why: "Fiscal strain in a core euro-zone economy adds to the EU's budget deadlock and to risk aversion that tends to hit emerging-market assets like the rand.",
           sources: [
-            { name: "Investopedia (via Yahoo Finance)", url: "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning" }
           ]
         }
       ]
@@ -552,29 +566,39 @@ const EDITION = {
       id: "tech", name: "Technology & AI",
       stories: [
         {
-          kicker: "Cybersecurity",
-          headline: "Hackers breached the US Air Force's Cloud One platform, Reuters reports",
-          dek: "Three people familiar with the matter said the intrusion, found within the past month during an upgrade, may have exposed sensitive tactical, personnel and logistics data.",
+          kicker: "AI · Courts",
+          headline: "OpenAI countersues Apple, accusing it of stealing trade secrets and leaning on suppliers",
+          dek: "In a filing in federal court in San Jose, OpenAI alleges a former employee who returned to Apple leaked dozens of documents about a prototype device at Apple's request, and that Apple pressured shared suppliers to slow OpenAI's hardware.",
           body: [
-            "Cloud One, run with Microsoft, Amazon, Oracle and Alphabet, hosts systems that collate air-defence radar data and track munitions at more than 200 bases. One source said the attackers exploited a software flaw to reach the platform's control plane; Reuters could not confirm whether data was stolen, and the attackers are unidentified. Migrations have been paused and Cyber Command brought in. The Air Force declined to comment on specific systems."
+            "Apple sued OpenAI and two former Apple staff in July, alleging trade secret theft, and called the countersuit a distraction. OpenAI says suppliers, fearing lost Apple business, rescheduled meetings, moved its production to night shifts or dropped work; it names none. A judge has threatened to bar OpenAI from using information Apple says is secret until trial, and OpenAI has pledged not to. The former partners are now rivals as OpenAI builds a device with Jony Ive."
           ],
-          why: "It is the latest in a run of breaches at US security agencies, and a reminder of how concentrated risk becomes when critical systems share one cloud.",
+          why: "The fight over AI hardware is moving into the courts, and its outcome will shape who controls the next generation of consumer devices.",
           sources: [
-            { name: "Reuters (via Yahoo News)", url: "https://www.yahoo.com/news/us/articles/exclusive-hackers-breach-us-air-110252874.html" },
-            { name: "Fox News", url: "https://www.foxnews.com/us/hackers-breach-air-force-flagship-cloud-computing-platform-report-says" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues" }
           ]
         },
         {
-          kicker: "Chips · Export controls",
-          headline: "Nvidia halts server shipments to Malaysia, Singapore, Thailand and Indonesia under new US rules",
-          dek: "Dell and Supermicro told buyers their orders would not ship, the Financial Times reports, after US licences became mandatory for advanced AI chips to those countries and Brazil from 19 November.",
+          kicker: "Defence tech",
+          headline: "Ukraine says a laser shot down a Russian jet-powered drone for the first time",
+          dek: "State-backed defence cluster Brave1 said the Blysk laser system, built by Carmine Sky and operated by a private air-defence team, downed a Geran jet drone while guarding a critical facility.",
           body: [
-            "Washington wants to close routes Chinese firms allegedly use to obtain restricted chips, including renting capacity in South-East Asian data centres. It is unclear whether the halt is temporary. The move follows Jensen Huang's brief resignation over reported links to a suspected Chinese spy, which China denies, and S&P placing Nvidia's AA rating on watch for a downgrade."
+            "Presidential adviser Serhiy Beskrestnov published footage of the drone falling. Brave1 cautioned that a first successful interception does not mean the technology is ready for mass deployment. Jet-powered drones are harder to catch than the older propeller Shaheds, and Russia launched 74 of them overnight into Saturday."
           ],
-          why: "Tighter chip controls are redrawing where AI data centres can be built, a factor for South Africa's own data-centre ambitions.",
+          why: "Cheap directed-energy defences could change the cost equation of drone warfare that is reshaping conflicts from Ukraine to the Gulf.",
           sources: [
-            { name: "Taipei Times (on the FT report)", url: "https://taipeitimes.com/News/biz/archives/2026/11/27/2003868455" },
-            { name: "The Next Web", url: "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia" }
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-" }
+          ]
+        },
+        {
+          kicker: "Cybersecurity · Update",
+          headline: "Pentagon says the Air Force cloud platform is secured but will not confirm a breach",
+          dek: "After Reuters reported hackers had reached the Air Force's Cloud One platform, a Defence Department official said it does not comment on the status of its networks; NBC News and Federal News Network also reported the breach.",
+          body: [
+            "Reuters' sources said the intrusion was found last month and could expose tactical, personnel and logistics data across more than 200 Air Force locations. The incident follows reported hacks of the CIA and FBI and of suppliers to JPMorgan Chase, Visa and Mastercard."
+          ],
+          why: "Concentrating critical military systems in shared commercial clouds raises the stakes of a single compromise.",
+          sources: [
+            { name: "Euronews", url: "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported" }
           ]
         }
       ]
@@ -584,36 +608,32 @@ const EDITION = {
 
 /* Headlines from the previous edition (only one day is kept). */
 const PREVIOUS = {
-  dateLong: "Friday, 27 November 2026 (Edition 23)",
+  dateLong: "Saturday, 28 November 2026 (Edition 24)",
   items: [
-    { section: "Wars & Conflicts", headline: "Drone strike on a Kuwaiti air-defence site kills two Italian technicians as Iran denies involvement" },
-    { section: "Wars & Conflicts", headline: "Israeli strikes kill eight in Gaza as Hamas weighs its response and Israel signals it will let in more aid" },
-    { section: "Wars & Conflicts", headline: "Russian attacks kill 10 across Ukraine as Zelensky warns a new mass strike on the power grid is coming" },
-    { section: "Wars & Conflicts", headline: "Guards claim a supertanker and a second ship hit mines near Khasab as Trump tells troops victory is 'at hand'" },
-    { section: "World Politics", headline: "EU leaders clash over a record seven-year budget as Merz threatens a veto unless all 27 back a Ukraine loan" },
-    { section: "World Politics", headline: "Eisenkot reaches a preliminary coalition deal with the left-wing Democrats and moves closer to the ultra-Orthodox" },
-    { section: "World Politics", headline: "Spain votes on Sunday with polls pointing to a Popular Party–Vox majority" },
-    { section: "South African Politics", headline: "ActionSA's Nasiphi Moya re-elected Tshwane mayor as the ANC-led pact pushes the DA into opposition" },
-    { section: "South African Politics", headline: "Ekurhuleni, Durban, Nelson Mandela Bay and Mangaung elect mayors today as the ANC delays its briefing a third time" },
-    { section: "South African Politics", headline: "ATM and EFF say they will appeal the ruling that set aside the Phala Phala impeachment report" },
-    { section: "South African Politics", headline: "Protected witness tells the Madlanga commission he suspects a tow-truck boss ordered his relative's murder" },
-    { section: "Climate & Environment", headline: "Earth spends six straight days 2°C above pre-industrial levels for the first time" },
-    { section: "Climate & Environment", headline: "Thanksgiving nor'easter floods the US East Coast and leaves nearly 900,000 without power" },
-    { section: "Climate & Environment", headline: "Heat warnings for the Karoo and West Coast as severe storms threaten the northern provinces" },
-    { section: "Science", headline: "ESA's Hera finds a stadium-sized crater where NASA's DART probe struck the asteroid Dimorphos" },
-    { section: "Science", headline: "Euclid spots the most distant quasar yet, shining 630 million years after the Big Bang" },
-    { section: "Science", headline: "ALMA detects titanium monoxide in a star-forming region for the first time" },
-    { section: "Health & Medicine", headline: "Congo's Bundibugyo Ebola outbreak passes 12,000 confirmed cases as fighting in Ituri disrupts the response" },
-    { section: "Health & Medicine", headline: "First generic lenacapavir shipments reach Africa, starting with Zambia" },
-    { section: "Health & Medicine", headline: "ADHD medicines in pregnancy not linked to neurodevelopmental disorders in children, a BMJ cohort of 3.6 million finds" },
-    { section: "Health & Medicine", headline: "Kenyan court rules a US-backed Ebola quarantine site breached the constitution and halts work on it" },
-    { section: "Economy & Markets", headline: "South African producer inflation jumps to 8.1%, its highest since April 2023, on fuel costs" },
-    { section: "Economy & Markets", headline: "S&P and Moody's review South Africa today, with an S&P upgrade to BB+ widely expected" },
-    { section: "Economy & Markets", headline: "Brent climbs 2% to about $96.57 on Hormuz mine claims ahead of Sunday's OPEC+ meeting" },
-    { section: "Economy & Markets", headline: "European shares rally almost 2% while Wall Street is shut for Thanksgiving" },
-    { section: "Technology & AI", headline: "S&P puts Nvidia's AA credit rating on watch for a downgrade over board oversight and 'key man' risk" },
-    { section: "Technology & AI", headline: "US regulator approves SpaceX's plan for up to a million AI data-centre satellites" },
-    { section: "Technology & AI", headline: "Anthropic's Amodei calls rivals' claim he wants humans to surrender control to AI 'absurd'" }
+    { section: "South African Politics", headline: "Mashaba wins Johannesburg and the ANC takes Ekurhuleni as the DA is shut out of every Gauteng metro" },
+    { section: "Wars & Conflicts", headline: "US aircraft disable a ship leaving Iran as Tehran vows it will not let the blockade stand" },
+    { section: "Wars & Conflicts", headline: "Italy says the drone that killed two technicians in Kuwait was Iranian-made; Tehran offers a joint inquiry" },
+    { section: "Wars & Conflicts", headline: "Russian drones cut power in six Ukrainian regions as Trump says a peace deal could come quickly" },
+    { section: "Wars & Conflicts", headline: "Houthi strike on Aramco's Jazan refinery kills a worker and halts some operations" },
+    { section: "World Politics", headline: "EU summit ends without a budget deal, leaving Ukraine's €45 billion loan in limbo until mid-December" },
+    { section: "World Politics", headline: "Spain's campaign closes with Sánchez banking on a late left-wing surge to stop a PP-Vox government" },
+    { section: "World Politics", headline: "Netanyahu reportedly weighs offering Eisenkot the top job in a rotation as Ra'am moves to recognise Hamas as a terror group" },
+    { section: "South African Politics", headline: "MK's Mxolisi Phakathi becomes Durban mayor in an ANC deal that rattles KZN's provincial coalition" },
+    { section: "South African Politics", headline: "DA's Retief Odendaal returns as Nelson Mandela Bay mayor at the head of a six-party coalition" },
+    { section: "South African Politics", headline: "Mbalula says the ANC will publish its coalition accord so residents can hold councillors to account" },
+    { section: "Climate & Environment", headline: "Level 4 storm warning for Durban and northern KwaZulu-Natal today" },
+    { section: "Climate & Environment", headline: "Record heat drained the world's rivers and lakes in 2023 and 2024, a Science study finds" },
+    { section: "Science", headline: "Engineered 'molecular glue' keeps chromosomes together in aged mouse eggs" },
+    { section: "Science", headline: "Deepest explosive volcanic eruption yet found, 6 km down in the Mariana Trench" },
+    { section: "Science", headline: "Cygnus XL cargo ship set to launch to the space station on Sunday" },
+    { section: "Health & Medicine", headline: "Constitutional Court dismisses two challenges to the NHI Act, one by a single vote" },
+    { section: "Health & Medicine", headline: "WHO keeps Congo's Ebola emergency in place and urges faster vaccine and drug trials" },
+    { section: "Health & Medicine", headline: "Measles deaths fall to a historic low of 72,000, but 59 countries had major outbreaks, WHO says" },
+    { section: "Economy & Markets", headline: "S&P upgrades South Africa to BB+ and lifts its rand debt to investment grade" },
+    { section: "Economy & Markets", headline: "Brent ends the week up about 3%, its first weekly gain in November, before Sunday's OPEC+ meeting" },
+    { section: "Economy & Markets", headline: "Wall Street rallies into the weekend as chipmakers rebound, giving the Dow its best week since 2022" },
+    { section: "Technology & AI", headline: "Hackers breached the US Air Force's Cloud One platform, Reuters reports" },
+    { section: "Technology & AI", headline: "Nvidia halts server shipments to Malaysia, Singapore, Thailand and Indonesia under new US rules" }
   ]
 };
 /* ====================== EDITION DATA: END ====================== */
