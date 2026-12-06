@@ -189,7 +189,7 @@ body.in-topic .filter { display: block; max-width: 820px; margin: 14px auto 0; f
   <div class="ears"><span id="ear-left"></span><span id="ear-right"></span></div>
   <header class="nameplate">
     <h1>The Dawn Edition</h1>
-    <div class="motto">The week in review, delivered every Sunday morning</div>
+    <div class="motto">The week in review, delivered every Monday morning</div>
   </header>
   <div class="dateline">
     <span id="dateline-text"></span>
@@ -213,7 +213,7 @@ body.in-topic .filter { display: block; max-width: 820px; margin: 14px auto 0; f
 
 <script>
 /* ===================== EDITION DATA: START =====================
-   The weekly task replaces EDITION with this Sunday's paper and moves the
+   The weekly task replaces EDITION with this Monday's paper and moves the
    previous EDITION's headlines into PREVIOUS. Everything below the
    END marker is the template and stays unchanged. */
 const EDITION = {
@@ -722,11 +722,11 @@ const PREVIOUS = {
     arch += '<p class="sources" style="margin:0 0 8px">' + esc(PREVIOUS.dateLong) + "</p><ul>" +
       PREVIOUS.items.map((i) => "<li><span>" + esc(i.section) + "</span>" + esc(i.headline) + "</li>").join("") + "</ul>";
   } else {
-    arch += '<p class="empty">This is the first edition. From next Sunday, the previous week\'s headlines will be listed here.</p>';
+    arch += '<p class="empty">This is the first edition. From next Monday, the previous week\'s headlines will be listed here.</p>';
   }
   $("archive").innerHTML = arch;
 
-  $("colophon").textContent = "Edition " + EDITION.number + " · Refreshed every Sunday morning · Click any headline to read more";
+  $("colophon").textContent = "Edition " + EDITION.number + " · Refreshed every Monday morning · Click any headline to read more";
 
   // Home shows the lead and the topic grid; #<section-id> shows just that topic.
   function route() {
